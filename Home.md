@@ -140,7 +140,7 @@ Welcome to the OSIRIS wiki!
 * [OSIRIS:StrandBias](https://github.com/siric-osiris/OSIRIS/wiki/ConceptualDomain#osirisstrandbias)
 * [LOINC:LL378-1](https://github.com/siric-osiris/OSIRIS/wiki/ConceptualDomain#loincll378-1)
 * [LOINC:LL381-5](https://github.com/siric-osiris/OSIRIS/wiki/ConceptualDomain#loincll381-5)
-* [ACMG](https://github.com/siric-osiris/OSIRIS/wiki/ConceptualDomain#acmg)
+* [OSIRIS:MolecularTumorBoardConclusion](ConceptualDomain#osirismoleculartumorboardconclusion)
 * [OBI](https://github.com/siric-osiris/OSIRIS/wiki/ConceptualDomain#obi)
 * [OSIRIS:ExpressionDataType](https://github.com/siric-osiris/OSIRIS/wiki/ConceptualDomain#osirisexpressiondatatype)
 * [OSIRIS:ExpressionValue](https://github.com/siric-osiris/OSIRIS/wiki/ConceptualDomain#osirisexpressionvalue)
