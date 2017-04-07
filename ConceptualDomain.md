@@ -239,7 +239,13 @@
 | ValueMeaning | LabelValueMeaning | Referentiel | url | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ConceptualDomain | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
 | ------------ | ----------------- | ----------- | --- | -------------------- | ---------------------- | -------------------- | ---------------- | ----------- | -------------- | ------------------ | --------------------- |
 | MIABIS-41 | cf. MIABIS-41 | MIABIS-41/MIABIS-2.0-14 | https://github.com/MIABIS/miabis/wiki/Structured-data-and-lists#material-type | Enumerated | String | C58 | MIABIS-41 | BiologicalSample | SampleNature | Nature de l'échantillon | La nature du contenu |
-| MIABIS-41 | cf. MIABIS-41 | MIABIS-41/MIABIS-2.0-14 | https://github.com/MIABIS/miabis/wiki/Structured-data-and-lists#material-type | Enumerated | String | C59 | MIABIS-41 | BiologicalSample | SampleOrigin | Nature du prélèvement (tumoral / sain) | Le type de dérivé |
+
+## OSIRIS:SampleOrigin
+
+| ValueMeaning | LabelValueMeaning | Referentiel | url | TypeConceptualDomain | FormatConceptualDomain | IdDataElementConcept | ConceptualDomain | ObjectClass | ObjectProperty | DataElementConcept | DefDataElementConcept |
+| ------------ | ----------------- | ----------- | --- | -------------------- | ---------------------- | -------------------- | ---------------- | ----------- | -------------- | ------------------ | --------------------- |
+| OSIRIS:O59-1 | Sain | OSIRIS |  | Enumerated | String | C59 | OSIRIS:SampleOrigin | BiologicalSample | SampleOrigin | Nature du prélèvement (tumoral / sain) | Le type de dérivé |
+| OSIRIS:O59-2 | Tumoral | OSIRIS |  | Enumerated | String | C59 | OSIRIS:SampleOrigin | BiologicalSample | SampleOrigin | Nature du prélèvement (tumoral / sain) | Le type de dérivé |
 
 # OMIC
 ---

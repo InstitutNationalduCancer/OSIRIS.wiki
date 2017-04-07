@@ -73,6 +73,7 @@
 * [MIABIS-40](ConceptualDomain#miabis-40)
 * [MIABIS-43](ConceptualDomain#miabis-43)
 * [MIABIS-41](ConceptualDomain#miabis-41)
+* [OSIRIS:SampleOrigin](ConceptualDomain#osirissampleorigin)
 
 ## OMIC
 ---
