@@ -30,6 +30,6 @@
 * [Fusion](wiki/#Fusion)
 * [CNV](#CNV)
 * [Variant](wiki/Home#Variant)
-* [Annotation](wiki#Annotation)
+* [Annotation](Home#Annotation)
 * [VariantInSample](wiki#VariantInSample)
 * [GeneExpression](wiki#GeneExpression)
