@@ -1,6 +1,6 @@
 # Annotation_RNASequenceVariation
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                                 |
 |:------------------------|:------------------------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_RNASequenceVariation                                                                       |
 | ObjectPropertyLabelEN   | RNA Sequence Variation                                                                                |
 | ObjectPropertyLabelFR   | RNA Sequence Variation                                                                                |
-| DataElementConceptDefEN | HGVS nomenclature sur le TranscriptReferenceSequenceId choisi et expérimentalement observé sur l'ARN. |
-| DataElementConceptDefFR | HGVS nomenclature on the given TranscriptReferenceSequenceId and experimentely observed on RNA.       |
+| DataElementConceptDefEN | HGVS nomenclature on the given TranscriptReferenceSequenceId and experimentely observed on RNA.       |
+| DataElementConceptDefFR | HGVS nomenclature sur le TranscriptReferenceSequenceId choisi et expérimentalement observé sur l'ARN. |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # AlterationOnSample_AlterationType
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                             |
 |:------------------------|:------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | AlterationOnSample_AlterationType                                 |
 | ObjectPropertyLabelEN   | Alteration Type                                                   |
 | ObjectPropertyLabelFR   | Alteration Type                                                   |
-| DataElementConceptDefEN | Type général de l'altération génétique (type de haut niveau)      |
-| DataElementConceptDefFR | General type of the detected genetic alteration (high level type) |
+| DataElementConceptDefEN | General type of the detected genetic alteration (high level type) |
+| DataElementConceptDefFR | Type général de l'altération génétique (type de haut niveau)      |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # TumorPathologyEvent_G8
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                  |
 |:------------------------|:-----------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_G8                                                 |
 | ObjectPropertyLabelEN   | G8 score                                                               |
 | ObjectPropertyLabelFR   | Outil de dépistage G8 (score)                                          |
-| DataElementConceptDefEN | Outil d'évaluation de l'état général des patients âgés ayant un cancer |
-| DataElementConceptDefFR | Tool for the evaluation of the general condition of the patient        |
+| DataElementConceptDefEN | Tool for the evaluation of the general condition of the patient        |
+| DataElementConceptDefFR | Outil d'évaluation de l'état général des patients âgés ayant un cancer |
 
 ## Specifications
 

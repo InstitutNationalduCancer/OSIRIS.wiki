@@ -1,6 +1,6 @@
 # Technology_PlatformName
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                          |
 |:------------------------|:-------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Technology_PlatformName                                                        |
 | ObjectPropertyLabelEN   | Platform Name                                                                  |
 | ObjectPropertyLabelFR   | Platform Name                                                                  |
-| DataElementConceptDefEN | Nom de la plateforme technologique (fournisseur suivi du nom de la plateforme) |
-| DataElementConceptDefFR | Technological platform name (provider followed by the platform name)           |
+| DataElementConceptDefEN | Technological platform name (provider followed by the platform name)           |
+| DataElementConceptDefFR | Nom de la plateforme technologique (fournisseur suivi du nom de la plateforme) |
 
 ## Specifications
 

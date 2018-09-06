@@ -1,6 +1,6 @@
 # TumorPathologyEvent_TopographyCode
 
-## Concept
+## Data Element
 
 | Attribute               | Value                              |
 |:------------------------|:-----------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_TopographyCode |
 | ObjectPropertyLabelEN   | Topography Code                    |
 | ObjectPropertyLabelFR   | Code Localisation                  |
-| DataElementConceptDefEN | Localisation de la tumeur primaire |
-| DataElementConceptDefFR | Localisation of the primary tumor  |
+| DataElementConceptDefEN | Localisation of the primary tumor  |
+| DataElementConceptDefFR | Localisation de la tumeur primaire |
 
 ## Specifications
 

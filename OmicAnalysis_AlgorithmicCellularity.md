@@ -1,6 +1,6 @@
 # OmicAnalysis_AlgorithmicCellularity
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                        |
 |:------------------------|:-------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | OmicAnalysis_AlgorithmicCellularity                          |
 | ObjectPropertyLabelEN   | Algorithmic Cellularity                                      |
 | ObjectPropertyLabelFR   | Algorithmic Cellularity                                      |
-| DataElementConceptDefEN | Pourcentage de cellules tumorales calculé pour l'échantillon |
-| DataElementConceptDefFR | Calculated percentage of tumor cells in sample               |
+| DataElementConceptDefEN | Calculated percentage of tumor cells in sample               |
+| DataElementConceptDefFR | Pourcentage de cellules tumorales calculé pour l'échantillon |
 
 ## Specifications
 

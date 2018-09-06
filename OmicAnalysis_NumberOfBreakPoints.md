@@ -1,6 +1,6 @@
 # OmicAnalysis_NumberOfBreakPoints
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                |
 |:------------------------|:-----------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | OmicAnalysis_NumberOfBreakPoints                     |
 | ObjectPropertyLabelEN   | Number Of Break Points                               |
 | ObjectPropertyLabelFR   | Number Of Break Points                               |
-| DataElementConceptDefEN | Nombre de cassures calculé pour un profile génomique |
-| DataElementConceptDefFR | Calculated number of break points in genomic profile |
+| DataElementConceptDefEN | Calculated number of break points in genomic profile |
+| DataElementConceptDefFR | Nombre de cassures calculé pour un profile génomique |
 
 ## Specifications
 

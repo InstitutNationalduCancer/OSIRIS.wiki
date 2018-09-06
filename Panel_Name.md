@@ -1,6 +1,6 @@
 # Panel_Name
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                         |
 |:------------------------|:----------------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Panel_Name                                                                                    |
 | ObjectPropertyLabelEN   | Name                                                                                          |
 | ObjectPropertyLabelFR   | Name                                                                                          |
-| DataElementConceptDefEN | Nom du panel ciblé utilisé (fournisseur suivi du nom du panel)                                |
-| DataElementConceptDefFR | Name of the panel targeted by the experimental analysis (provider followed by the panel name) |
+| DataElementConceptDefEN | Name of the panel targeted by the experimental analysis (provider followed by the panel name) |
+| DataElementConceptDefFR | Nom du panel ciblé utilisé (fournisseur suivi du nom du panel)                                |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # BiologicalSample_TumorCellularity
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                          |
 |:------------------------|:---------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | BiologicalSample_TumorCellularity                              |
 | ObjectPropertyLabelEN   | Tumor Cellularity                                              |
 | ObjectPropertyLabelFR   | % de cellules tumorales                                        |
-| DataElementConceptDefEN | Pourcentage de cellules tumorales quantifié dans l'échantillon |
-| DataElementConceptDefFR | Percentage of tumor cells quantified in the sample             |
+| DataElementConceptDefEN | Percentage of tumor cells quantified in the sample             |
+| DataElementConceptDefFR | Pourcentage de cellules tumorales quantifié dans l'échantillon |
 
 ## Specifications
 

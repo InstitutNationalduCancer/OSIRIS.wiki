@@ -1,6 +1,6 @@
 # Treatment_Type
 
-## Concept
+## Data Element
 
 | Attribute               | Value              |
 |:------------------------|:-------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_Type     |
 | ObjectPropertyLabelEN   | Type               |
 | ObjectPropertyLabelFR   | Type de traitement |
-| DataElementConceptDefEN | Type de traitement |
-| DataElementConceptDefFR | Type of treatment  |
+| DataElementConceptDefEN | Type of treatment  |
+| DataElementConceptDefFR | Type de traitement |
 
 ## Specifications
 

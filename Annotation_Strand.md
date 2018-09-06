@@ -1,6 +1,6 @@
 # Annotation_Strand
 
-## Concept
+## Data Element
 
 | Attribute               | Value             |
 |:------------------------|:------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_Strand |
 | ObjectPropertyLabelEN   | Strand            |
 | ObjectPropertyLabelFR   | Strand            |
-| DataElementConceptDefEN | Brin              |
-| DataElementConceptDefFR | Strand            |
+| DataElementConceptDefEN | Strand            |
+| DataElementConceptDefFR | Brin              |
 
 ## Specifications
 

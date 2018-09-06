@@ -1,6 +1,6 @@
 # ResponseEvaluation_Date
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                            |
 |:------------------------|:-------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | ResponseEvaluation_Date                          |
 | ObjectPropertyLabelEN   | Date                                             |
 | ObjectPropertyLabelFR   | Date de l'évaluation de la réponse               |
-| DataElementConceptDefEN | Date de l'évaluation de la réponse au traitement |
-| DataElementConceptDefFR | Date of assessment of treatment response         |
+| DataElementConceptDefEN | Date of assessment of treatment response         |
+| DataElementConceptDefFR | Date de l'évaluation de la réponse au traitement |
 
 ## Specifications
 

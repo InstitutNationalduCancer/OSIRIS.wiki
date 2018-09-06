@@ -1,6 +1,6 @@
 # GeneExpression_DataType
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                            |
 |:------------------------|:---------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | GeneExpression_DataType                                                          |
 | ObjectPropertyLabelEN   | Data Type                                                                        |
 | ObjectPropertyLabelFR   | Data Type                                                                        |
-| DataElementConceptDefEN | Type de la valeur d'expression correspondant au niveau de traitement des données |
-| DataElementConceptDefFR | Type of the expression value corresponding to the level of data processing       |
+| DataElementConceptDefEN | Type of the expression value corresponding to the level of data processing       |
+| DataElementConceptDefFR | Type de la valeur d'expression correspondant au niveau de traitement des données |
 
 ## Specifications
 

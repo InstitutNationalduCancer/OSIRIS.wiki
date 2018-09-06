@@ -1,6 +1,6 @@
 # Annotation_AminoAcidChange
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                  |
 |:------------------------|:-------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_AminoAcidChange                             |
 | ObjectPropertyLabelEN   | Amino Acid Change                                      |
 | ObjectPropertyLabelFR   | Amino Acid Change                                      |
-| DataElementConceptDefEN | Nomenclature HGVS sur le transcript de protéine choisi |
-| DataElementConceptDefFR | HGVS nomenclature on the chosen protein transcript     |
+| DataElementConceptDefEN | HGVS nomenclature on the chosen protein transcript     |
+| DataElementConceptDefFR | Nomenclature HGVS sur le transcript de protéine choisi |
 
 ## Specifications
 

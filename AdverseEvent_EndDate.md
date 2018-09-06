@@ -1,6 +1,6 @@
 # AdverseEvent_EndDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                       |
 |:------------------------|:------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | AdverseEvent_EndDate                                        |
 | ObjectPropertyLabelEN   | End Date                                                    |
 | ObjectPropertyLabelFR   | Date de fin                                                 |
-| DataElementConceptDefEN | Date de fin de l'événement indésirable (si elle est connue) |
-| DataElementConceptDefFR | End date of the adverse event (if known)                    |
+| DataElementConceptDefEN | End date of the adverse event (if known)                    |
+| DataElementConceptDefFR | Date de fin de l'événement indésirable (si elle est connue) |
 
 ## Specifications
 

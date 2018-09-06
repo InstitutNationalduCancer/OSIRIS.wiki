@@ -1,6 +1,6 @@
 # TumorPathologyEvent_HistologicalGradeType
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                      |
 |:------------------------|:-------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_HistologicalGradeType  |
 | ObjectPropertyLabelEN   | Histological Grade Type                    |
 | ObjectPropertyLabelFR   | HistologicalGradeType                      |
-| DataElementConceptDefEN | Liste des échelles de grading histologique |
-| DataElementConceptDefFR | List of histological grading scales        |
+| DataElementConceptDefEN | List of histological grading scales        |
+| DataElementConceptDefFR | Liste des échelles de grading histologique |
 
 ## Specifications
 

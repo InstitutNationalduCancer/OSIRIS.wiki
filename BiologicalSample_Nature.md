@@ -1,6 +1,6 @@
 # BiologicalSample_Nature
 
-## Concept
+## Data Element
 
 | Attribute               | Value                   |
 |:------------------------|:------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | BiologicalSample_Nature |
 | ObjectPropertyLabelEN   | Nature                  |
 | ObjectPropertyLabelFR   | Nature de l'échantillon |
-| DataElementConceptDefEN | Nature de l'échantillon |
-| DataElementConceptDefFR | Nature of the sample    |
+| DataElementConceptDefEN | Nature of the sample    |
+| DataElementConceptDefFR | Nature de l'échantillon |
 
 ## Specifications
 

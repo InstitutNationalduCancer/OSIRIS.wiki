@@ -1,6 +1,6 @@
 # Treatment_SurgeryResectionQuality
 
-## Concept
+## Data Element
 
 | Attribute               | Value                             |
 |:------------------------|:----------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_SurgeryResectionQuality |
 | ObjectPropertyLabelEN   | Surgery Resection Quality         |
 | ObjectPropertyLabelFR   | Qualité de la résection (anapath) |
-| DataElementConceptDefEN | Qualité de la résection (anapath) |
-| DataElementConceptDefFR | Quality of resection (anapath)    |
+| DataElementConceptDefEN | Quality of resection (anapath)    |
+| DataElementConceptDefFR | Qualité de la résection (anapath) |
 
 ## Specifications
 

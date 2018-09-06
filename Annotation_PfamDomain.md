@@ -1,6 +1,6 @@
 # Annotation_PfamDomain
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                          |
 |:------------------------|:-----------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_PfamDomain                          |
 | ObjectPropertyLabelEN   | Pfam Domain                                    |
 | ObjectPropertyLabelFR   | Pfam Domain                                    |
-| DataElementConceptDefEN | Domaines Pfams liés à la position d'altération |
-| DataElementConceptDefFR | Pfams domains related to alteration position   |
+| DataElementConceptDefEN | Pfams domains related to alteration position   |
+| DataElementConceptDefFR | Domaines Pfams liés à la position d'altération |
 
 ## Specifications
 

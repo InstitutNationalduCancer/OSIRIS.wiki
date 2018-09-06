@@ -1,6 +1,6 @@
 # Fusion_InFrame
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                              |
 |:------------------------|:---------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Fusion_InFrame                                     |
 | ObjectPropertyLabelEN   | In Frame                                           |
 | ObjectPropertyLabelFR   | In Frame                                           |
-| DataElementConceptDefEN | Indiquez si la fusion est dans le cadre de lecture |
-| DataElementConceptDefFR | Specify whether the fusion is in frame             |
+| DataElementConceptDefEN | Specify whether the fusion is in frame             |
+| DataElementConceptDefFR | Indiquez si la fusion est dans le cadre de lecture |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # AlterationOnSample_Actionability
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                                 |
 |:------------------------|:------------------------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | AlterationOnSample_Actionability                                                                      |
 | ObjectPropertyLabelEN   | Actionability                                                                                         |
 | ObjectPropertyLabelFR   | Actionability                                                                                         |
-| DataElementConceptDefEN | Conclusion du clinicien sur l'actionabilité du variant lors de la rcpm                                |
-| DataElementConceptDefFR | Conclusion of the clinicians wether the variant is actionable or not during the Molecular Tumor Board |
+| DataElementConceptDefEN | Conclusion of the clinicians wether the variant is actionable or not during the Molecular Tumor Board |
+| DataElementConceptDefFR | Conclusion du clinicien sur l'actionabilité du variant lors de la rcpm                                |
 
 ## Specifications
 

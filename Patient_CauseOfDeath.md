@@ -1,6 +1,6 @@
 # Patient_CauseOfDeath
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                            |
 |:------------------------|:-------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Patient_CauseOfDeath                             |
 | ObjectPropertyLabelEN   | Cause of death                                   |
 | ObjectPropertyLabelFR   | Cause de décès                                   |
-| DataElementConceptDefEN | Descriptif de la cause de décès du patient       |
-| DataElementConceptDefFR | Description of the cause of death of the patient |
+| DataElementConceptDefEN | Description of the cause of death of the patient |
+| DataElementConceptDefFR | Descriptif de la cause de décès du patient       |
 
 ## Specifications
 

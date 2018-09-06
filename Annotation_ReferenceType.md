@@ -1,6 +1,6 @@
 # Annotation_ReferenceType
 
-## Concept
+## Data Element
 
 | Attribute               | Value                    |
 |:------------------------|:-------------------------|

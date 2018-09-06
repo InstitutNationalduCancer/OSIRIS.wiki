@@ -1,6 +1,6 @@
 # TumorPathologyEvent_Laterality
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                          |
 |:------------------------|:-----------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_Laterality                 |
 | ObjectPropertyLabelEN   | Laterality                                     |
 | ObjectPropertyLabelFR   | Latéralité                                     |
-| DataElementConceptDefEN | Latéralité de la localisation (si elle existe) |
-| DataElementConceptDefFR | Laterality of location (if it exists)          |
+| DataElementConceptDefEN | Laterality of location (if it exists)          |
+| DataElementConceptDefFR | Latéralité de la localisation (si elle existe) |
 
 ## Specifications
 

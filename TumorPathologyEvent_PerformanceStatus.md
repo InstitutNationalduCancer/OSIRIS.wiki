@@ -1,6 +1,6 @@
 # TumorPathologyEvent_PerformanceStatus
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                             |
 |:------------------------|:------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_PerformanceStatus                             |
 | ObjectPropertyLabelEN   | Performance Status                                                |
 | ObjectPropertyLabelFR   | Echelle d'autonomie / Performance status                          |
-| DataElementConceptDefEN | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
-| DataElementConceptDefFR | Definition of the autonomy scale (Karnofsky scale or OMS)         |
+| DataElementConceptDefEN | Definition of the autonomy scale (Karnofsky scale or OMS)         |
+| DataElementConceptDefFR | Définition de l'échelle d'autonomie (échelle de Karnofsky ou OMS) |
 
 ## Specifications
 

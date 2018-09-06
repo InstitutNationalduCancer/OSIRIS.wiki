@@ -1,6 +1,6 @@
 # Annotation_MutationPredictionAlgorithm
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                        |
 |:------------------------|:-------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_MutationPredictionAlgorithm                       |
 | ObjectPropertyLabelEN   | Mutation Prediction Algorithm                                |
 | ObjectPropertyLabelFR   | Mutation Prediction Algorithm                                |
-| DataElementConceptDefEN | Algorithme pour prédire l'effet de variation sur la protéine |
-| DataElementConceptDefFR | Algorithm to predict the variation effect over the protein   |
+| DataElementConceptDefEN | Algorithm to predict the variation effect over the protein   |
+| DataElementConceptDefFR | Algorithme pour prédire l'effet de variation sur la protéine |
 
 ## Specifications
 

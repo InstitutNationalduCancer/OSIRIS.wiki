@@ -1,6 +1,6 @@
 # Variant_ReferenceAllele
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                                                        |
 |:------------------------|:-----------------------------------------------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Variant_ReferenceAllele                                                                                                      |
 | ObjectPropertyLabelEN   | Reference Allele                                                                                                             |
 | ObjectPropertyLabelFR   | Reference Allele                                                                                                             |
-| DataElementConceptDefEN | Allèle de référence du brin plus à cette position. Incluez la séquence délétée pour une délétion, ou "-" pour une insertion. |
-| DataElementConceptDefFR | Plus strand reference allele at this position. Include the sequence deleted for a deletion, or '-' for an insertion.         |
+| DataElementConceptDefEN | Plus strand reference allele at this position. Include the sequence deleted for a deletion, or '-' for an insertion.         |
+| DataElementConceptDefFR | Allèle de référence du brin plus à cette position. Incluez la séquence délétée pour une délétion, ou "-" pour une insertion. |
 
 ## Specifications
 

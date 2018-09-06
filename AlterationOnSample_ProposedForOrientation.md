@@ -1,6 +1,6 @@
 # AlterationOnSample_ProposedForOrientation
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                       |
 |:------------------------|:--------------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | AlterationOnSample_ProposedForOrientation                                                   |
 | ObjectPropertyLabelEN   | Proposed For Orientation                                                                    |
 | ObjectPropertyLabelFR   | Proposed For Orientation                                                                    |
-| DataElementConceptDefEN | La conclusion de la RCPM a-t-elle été utilisée pour l'orientation thérapeutique du patient? |
-| DataElementConceptDefFR | Is the ClinicalTumorBoardConclusion used to orient the treatment decision ?                 |
+| DataElementConceptDefEN | Is the ClinicalTumorBoardConclusion used to orient the treatment decision ?                 |
+| DataElementConceptDefFR | La conclusion de la RCPM a-t-elle été utilisée pour l'orientation thérapeutique du patient? |
 
 ## Specifications
 

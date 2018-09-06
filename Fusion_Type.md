@@ -1,6 +1,6 @@
 # Fusion_Type
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                  |
 |:------------------------|:-----------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Fusion_Type                                                            |
 | ObjectPropertyLabelEN   | Type                                                                   |
 | ObjectPropertyLabelFR   | Type                                                                   |
-| DataElementConceptDefEN | Type de l'événement de fusion. Par exemple: translocation, readthrough |
-| DataElementConceptDefFR | Type of the fusion event. For eg: translocation, readthrough           |
+| DataElementConceptDefEN | Type of the fusion event. For eg: translocation, readthrough           |
+| DataElementConceptDefFR | Type de l'événement de fusion. Par exemple: translocation, readthrough |
 
 ## Specifications
 

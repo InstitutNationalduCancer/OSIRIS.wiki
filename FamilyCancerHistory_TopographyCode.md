@@ -1,6 +1,6 @@
 # FamilyCancerHistory_TopographyCode
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                 |
 |:------------------------|:----------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | FamilyCancerHistory_TopographyCode                                    |
 | ObjectPropertyLabelEN   | Topography Code                                                       |
 | ObjectPropertyLabelFR   | Code Localisation                                                     |
-| DataElementConceptDefEN | Code international de la localisation de l'antécédent carcinologique  |
-| DataElementConceptDefFR | International code for the localization of the oncologic primary site |
+| DataElementConceptDefEN | International code for the localization of the oncologic primary site |
+| DataElementConceptDefFR | Code international de la localisation de l'antécédent carcinologique  |
 
 ## Specifications
 

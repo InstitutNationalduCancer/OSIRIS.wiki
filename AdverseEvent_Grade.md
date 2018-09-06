@@ -1,6 +1,6 @@
 # AdverseEvent_Grade
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | AdverseEvent_Grade               |
 | ObjectPropertyLabelEN   | Grade                            |
 | ObjectPropertyLabelFR   | Grade                            |
-| DataElementConceptDefEN | Grade de l'évenement indésirable |
-| DataElementConceptDefFR | Grade of the adverse event       |
+| DataElementConceptDefEN | Grade of the adverse event       |
+| DataElementConceptDefFR | Grade de l'évenement indésirable |
 
 ## Specifications
 

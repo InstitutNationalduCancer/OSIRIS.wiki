@@ -1,6 +1,6 @@
 # Analysis_Date
 
-## Concept
+## Data Element
 
 | Attribute               | Value            |
 |:------------------------|:-----------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Analysis_Date    |
 | ObjectPropertyLabelEN   | Date             |
 | ObjectPropertyLabelFR   | Date d'analyse   |
-| DataElementConceptDefEN | Date d'analyse   |
-| DataElementConceptDefFR | Date of analysis |
+| DataElementConceptDefEN | Date of analysis |
+| DataElementConceptDefFR | Date d'analyse   |
 
 ## Specifications
 

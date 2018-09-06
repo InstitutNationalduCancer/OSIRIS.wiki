@@ -1,6 +1,6 @@
 # Treatment_ClinicalTrialId
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                |
 |:------------------------|:-------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_ClinicalTrialId            |
 | ObjectPropertyLabelEN   | Clinical Trial Id                    |
 | ObjectPropertyLabelFR   | Identifiant de l'essai clinique      |
-| DataElementConceptDefEN | Identifiant NCT de l'étude clinique  |
-| DataElementConceptDefFR | NCT identifier of the clinical study |
+| DataElementConceptDefEN | NCT identifier of the clinical study |
+| DataElementConceptDefFR | Identifiant NCT de l'étude clinique  |
 
 ## Specifications
 

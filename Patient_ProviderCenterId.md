@@ -1,6 +1,6 @@
 # Patient_ProviderCenterId
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                             |
 |:------------------------|:------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Patient_ProviderCenterId                                          |
 | ObjectPropertyLabelEN   | Provider  Center  Id                                              |
 | ObjectPropertyLabelFR   | Id du Centre fournisseur de données                               |
-| DataElementConceptDefEN | Identifiant du centre transmetteur de l'information (code FINESS) |
-| DataElementConceptDefFR | Center ID of the center providing the information                 |
+| DataElementConceptDefEN | Center ID of the center providing the information                 |
+| DataElementConceptDefFR | Identifiant du centre transmetteur de l'information (code FINESS) |
 
 ## Specifications
 

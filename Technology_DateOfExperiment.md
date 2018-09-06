@@ -1,6 +1,6 @@
 # Technology_DateOfExperiment
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                  |
 |:------------------------|:---------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Technology_DateOfExperiment            |
 | ObjectPropertyLabelEN   | Date Of Experiment                     |
 | ObjectPropertyLabelFR   | Date Of Experiment                     |
-| DataElementConceptDefEN | Date de l'expérience                   |
-| DataElementConceptDefFR | Date when the experiment was performed |
+| DataElementConceptDefEN | Date when the experiment was performed |
+| DataElementConceptDefFR | Date de l'expérience                   |
 
 ## Specifications
 

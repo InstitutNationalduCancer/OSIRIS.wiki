@@ -1,6 +1,6 @@
 # Treatment_SurgeryNature
 
-## Concept
+## Data Element
 
 | Attribute               | Value                   |
 |:------------------------|:------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_SurgeryNature |
 | ObjectPropertyLabelEN   | Surgery Nature          |
 | ObjectPropertyLabelFR   | Nature de la chirurgie  |
-| DataElementConceptDefEN | Nature de la chirurgie  |
-| DataElementConceptDefFR | Nature of the surgery   |
+| DataElementConceptDefEN | Nature of the surgery   |
+| DataElementConceptDefFR | Nature de la chirurgie  |
 
 ## Specifications
 

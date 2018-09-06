@@ -1,6 +1,6 @@
 # BiologicalSample_CollectDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | BiologicalSample_CollectDate |
 | ObjectPropertyLabelEN   | Collect Date                 |
 | ObjectPropertyLabelFR   | Date du prélèvement          |
-| DataElementConceptDefEN | Date du prélèvement          |
-| DataElementConceptDefFR | Date of sampling             |
+| DataElementConceptDefEN | Date of sampling             |
+| DataElementConceptDefFR | Date du prélèvement          |
 
 ## Specifications
 

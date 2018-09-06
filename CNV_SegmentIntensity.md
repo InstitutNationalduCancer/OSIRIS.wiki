@@ -1,6 +1,6 @@
 # CNV_SegmentIntensity
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | CNV_SegmentIntensity             |
 | ObjectPropertyLabelEN   | Segment Intensity                |
 | ObjectPropertyLabelFR   | Segment Intensity                |
-| DataElementConceptDefEN | Intensité du signal mesuré       |
-| DataElementConceptDefFR | Intensity of the measured signal |
+| DataElementConceptDefEN | Intensity of the measured signal |
+| DataElementConceptDefFR | Intensité du signal mesuré       |
 
 ## Specifications
 

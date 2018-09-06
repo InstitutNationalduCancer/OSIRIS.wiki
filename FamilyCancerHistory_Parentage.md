@@ -1,6 +1,6 @@
 # FamilyCancerHistory_Parentage
 
-## Concept
+## Data Element
 
 | Attribute               | Value                         |
 |:------------------------|:------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | FamilyCancerHistory_Parentage |
 | ObjectPropertyLabelEN   | Parentage                     |
 | ObjectPropertyLabelFR   | Parentage                     |
-| DataElementConceptDefEN | Lien de parenté               |
-| DataElementConceptDefFR | Family relationship           |
+| DataElementConceptDefEN | Family relationship           |
+| DataElementConceptDefFR | Lien de parenté               |
 
 ## Specifications
 

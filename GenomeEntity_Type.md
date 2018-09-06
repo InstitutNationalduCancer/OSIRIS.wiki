@@ -1,6 +1,6 @@
 # GenomeEntity_Type
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                         |
 |:------------------------|:--------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | GenomeEntity_Type                                             |
 | ObjectPropertyLabelEN   | Type                                                          |
 | ObjectPropertyLabelFR   | Type                                                          |
-| DataElementConceptDefEN | Type de l'entité du génome. Par exemple: gène, ARNm, ARNnc .. |
-| DataElementConceptDefFR | Type of the genome entity. For eg: gene, mRNA, ncRNA...       |
+| DataElementConceptDefEN | Type of the genome entity. For eg: gene, mRNA, ncRNA...       |
+| DataElementConceptDefFR | Type de l'entité du génome. Par exemple: gène, ARNm, ARNnc .. |
 
 ## Specifications
 

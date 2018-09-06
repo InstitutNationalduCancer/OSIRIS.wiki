@@ -1,6 +1,6 @@
 # TumorPathologyEvent_DiagnosisDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                     |
 |:------------------------|:------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_DiagnosisDate         |
 | ObjectPropertyLabelEN   | Diagnosis Date                            |
 | ObjectPropertyLabelFR   | Date du diagnostic                        |
-| DataElementConceptDefEN | Date du diagnostic de l'événement tumoral |
-| DataElementConceptDefFR | Date of diagnosis of the tumor event      |
+| DataElementConceptDefEN | Date of diagnosis of the tumor event      |
+| DataElementConceptDefFR | Date du diagnostic de l'événement tumoral |
 
 ## Specifications
 

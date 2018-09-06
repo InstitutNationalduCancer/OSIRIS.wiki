@@ -1,6 +1,6 @@
 # BiologicalSample_Origin
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                              |
 |:------------------------|:---------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | BiologicalSample_Origin                            |
 | ObjectPropertyLabelEN   | Origin                                             |
 | ObjectPropertyLabelFR   | Nature du prélèvement (tumoral / sain)             |
-| DataElementConceptDefEN | Nature du prélèvement d'origine (Sain ou Tumoral)  |
-| DataElementConceptDefFR | Nature of the original sample (Healthy or Tumoral) |
+| DataElementConceptDefEN | Nature of the original sample (Healthy or Tumoral) |
+| DataElementConceptDefFR | Nature du prélèvement d'origine (Sain ou Tumoral)  |
 
 ## Specifications
 

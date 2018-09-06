@@ -1,6 +1,6 @@
 # Variant_DNASequenceVariationType
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                             |
 |:------------------------|:--------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Variant_DNASequenceVariationType                  |
 | ObjectPropertyLabelEN   | DNA Sequence Variation Type                       |
 | ObjectPropertyLabelFR   | DNA Sequence Variation Type                       |
-| DataElementConceptDefEN | Type codifié de la variation de la séquence d'ADN |
-| DataElementConceptDefFR | Codified type of the DNA sequence variation       |
+| DataElementConceptDefEN | Codified type of the DNA sequence variation       |
+| DataElementConceptDefFR | Type codifié de la variation de la séquence d'ADN |
 
 ## Specifications
 

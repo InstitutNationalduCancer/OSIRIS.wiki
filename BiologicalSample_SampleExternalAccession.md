@@ -1,6 +1,6 @@
 # BiologicalSample_SampleExternalAccession
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                    |
 |:------------------------|:-----------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | BiologicalSample_SampleExternalAccession |
 | ObjectPropertyLabelEN   | Sample External Accession                |
 | ObjectPropertyLabelFR   | Id unique de l'échantillon               |
-| DataElementConceptDefEN | Identifiant unique de l'échantillon      |
-| DataElementConceptDefFR | Unique identifier of the sample          |
+| DataElementConceptDefEN | Unique identifier of the sample          |
+| DataElementConceptDefFR | Identifiant unique de l'échantillon      |
 
 ## Specifications
 

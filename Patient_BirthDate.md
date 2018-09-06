@@ -1,6 +1,6 @@
 # Patient_BirthDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Patient_BirthDate            |
 | ObjectPropertyLabelEN   | Birth Date                   |
 | ObjectPropertyLabelFR   | Date de naissance            |
-| DataElementConceptDefEN | Date de naissance du patient |
-| DataElementConceptDefFR | Date of birth of the patient |
+| DataElementConceptDefEN | Date of birth of the patient |
+| DataElementConceptDefFR | Date de naissance du patient |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # TumorPathologyEvent_StadeValue
 
-## Concept
+## Data Element
 
 | Attribute               | Value                          |
 |:------------------------|:-------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_StadeValue |
 | ObjectPropertyLabelEN   | Stade Value                    |
 | ObjectPropertyLabelFR   | StadeValue                     |
-| DataElementConceptDefEN | Valeur du stade                |
-| DataElementConceptDefFR | Stage value                    |
+| DataElementConceptDefEN | Stage value                    |
+| DataElementConceptDefFR | Valeur du stade                |
 
 ## Specifications
 

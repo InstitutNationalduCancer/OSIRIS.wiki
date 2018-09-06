@@ -1,6 +1,6 @@
 # Annotation_FusionPrimeEnd
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                           |
 |:------------------------|:------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_FusionPrimeEnd                       |
 | ObjectPropertyLabelEN   | Fusion Prime End                                |
 | ObjectPropertyLabelFR   | Fusion Prime End                                |
-| DataElementConceptDefEN | Indication du prime end du partenaire de fusion |
-| DataElementConceptDefFR | Prime end of the fusion partner                 |
+| DataElementConceptDefEN | Prime end of the fusion partner                 |
+| DataElementConceptDefFR | Indication du prime end du partenaire de fusion |
 
 ## Specifications
 

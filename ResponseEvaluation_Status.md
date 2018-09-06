@@ -1,6 +1,6 @@
 # ResponseEvaluation_Status
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                  |
 |:------------------------|:---------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | ResponseEvaluation_Status              |
 | ObjectPropertyLabelEN   | Status                                 |
 | ObjectPropertyLabelFR   | Statut de l'évaluation de la réponse   |
-| DataElementConceptDefEN | Evaluation de la réponse au traitement |
-| DataElementConceptDefFR | Assessment of treatment response       |
+| DataElementConceptDefEN | Assessment of treatment response       |
+| DataElementConceptDefFR | Evaluation de la réponse au traitement |
 
 ## Specifications
 

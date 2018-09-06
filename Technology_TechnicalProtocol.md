@@ -1,6 +1,6 @@
 # Technology_TechnicalProtocol
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Technology_TechnicalProtocol     |
 | ObjectPropertyLabelEN   | Technical Protocol               |
 | ObjectPropertyLabelFR   | Technical Protocol               |
-| DataElementConceptDefEN | Protocole de l'expérience        |
-| DataElementConceptDefFR | Protocol used for the experiment |
+| DataElementConceptDefEN | Protocol used for the experiment |
+| DataElementConceptDefFR | Protocole de l'expérience        |
 
 ## Specifications
 

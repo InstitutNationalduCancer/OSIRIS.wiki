@@ -1,6 +1,6 @@
 # Patient_Id
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                               |
 |:------------------------|:--------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Patient_Id                                                          |
 | ObjectPropertyLabelEN   | Patient Id                                                          |
 | ObjectPropertyLabelFR   | Id du patient                                                       |
-| DataElementConceptDefEN | Identifiant du patient dans le centre transmetteur de l'information |
-| DataElementConceptDefFR | Patient ID in the center providing the information                  |
+| DataElementConceptDefEN | Patient ID in the center providing the information                  |
+| DataElementConceptDefFR | Identifiant du patient dans le centre transmetteur de l'information |
 
 ## Specifications
 

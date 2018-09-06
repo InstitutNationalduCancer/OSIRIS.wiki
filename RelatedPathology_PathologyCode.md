@@ -1,6 +1,6 @@
 # RelatedPathology_PathologyCode
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                           |
 |:------------------------|:--------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | RelatedPathology_PathologyCode                                                  |
 | ObjectPropertyLabelEN   | Pathology Code                                                                  |
 | ObjectPropertyLabelFR   | Code                                                                            |
-| DataElementConceptDefEN | Code international de la pathologie associée (hors autre cancer). 3 caractères. |
-| DataElementConceptDefFR | International code for the related disease (other than cancer). 3 characters.   |
+| DataElementConceptDefEN | International code for the related disease (other than cancer). 3 characters.   |
+| DataElementConceptDefFR | Code international de la pathologie associée (hors autre cancer). 3 caractères. |
 
 ## Specifications
 

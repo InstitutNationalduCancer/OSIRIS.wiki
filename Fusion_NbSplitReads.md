@@ -1,6 +1,6 @@
 # Fusion_NbSplitReads
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                        |
 |:------------------------|:---------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Fusion_NbSplitReads                          |
 | ObjectPropertyLabelEN   | Nb Split Reads                               |
 | ObjectPropertyLabelFR   | Nb Split Reads                               |
-| DataElementConceptDefEN | Nombre de reads contenant le point de fusion |
-| DataElementConceptDefFR | Number of reads containing the fusion point  |
+| DataElementConceptDefEN | Number of reads containing the fusion point  |
+| DataElementConceptDefFR | Nombre de reads contenant le point de fusion |
 
 ## Specifications
 

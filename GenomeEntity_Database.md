@@ -1,6 +1,6 @@
 # GenomeEntity_Database
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                 |
 |:------------------------|:--------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | GenomeEntity_Database                 |
 | ObjectPropertyLabelEN   | Database                              |
 | ObjectPropertyLabelFR   | Database                              |
-| DataElementConceptDefEN | Base de données de l'entité génomique |
-| DataElementConceptDefFR | Database of the genome entity         |
+| DataElementConceptDefEN | Database of the genome entity         |
+| DataElementConceptDefFR | Base de données de l'entité génomique |
 
 ## Specifications
 

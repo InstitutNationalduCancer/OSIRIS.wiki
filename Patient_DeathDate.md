@@ -1,6 +1,6 @@
 # Patient_DeathDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Patient_DeathDate            |
 | ObjectPropertyLabelEN   | Death Date                   |
 | ObjectPropertyLabelFR   | Date de décès                |
-| DataElementConceptDefEN | Date de décès du patient     |
-| DataElementConceptDefFR | Date of death of the patient |
+| DataElementConceptDefEN | Date of death of the patient |
+| DataElementConceptDefFR | Date de décès du patient     |
 
 ## Specifications
 

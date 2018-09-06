@@ -1,6 +1,6 @@
 # TumorPathologyEvent_EndDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                               |
 |:------------------------|:----------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_EndDate                         |
 | ObjectPropertyLabelEN   | End Date                                            |
 | ObjectPropertyLabelFR   | Date de fin de l'événement                          |
-| DataElementConceptDefEN | Date de fin de l'événement tumoral ou de la maladie |
-| DataElementConceptDefFR | Date of end of cancer event or disease              |
+| DataElementConceptDefEN | Date of end of cancer event or disease              |
+| DataElementConceptDefFR | Date de fin de l'événement tumoral ou de la maladie |
 
 ## Specifications
 

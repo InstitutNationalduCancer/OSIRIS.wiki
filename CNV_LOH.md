@@ -1,6 +1,6 @@
 # CNV_LOH
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                                                        |
 |:------------------------|:-----------------------------------------------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | CNV_LOH                                                                                                                      |
 | ObjectPropertyLabelEN   | LOH                                                                                                                          |
 | ObjectPropertyLabelFR   | LOH                                                                                                                          |
-| DataElementConceptDefEN | Le segment est-il situé dans une région de perte d'hétérozygotie? (peut être indépendant des informations du numéro de copie |
-| DataElementConceptDefFR | Is the segment located in a region of loss of heterozygosity ? (can be independant from copy number information              |
+| DataElementConceptDefEN | Is the segment located in a region of loss of heterozygosity ? (can be independant from copy number information              |
+| DataElementConceptDefFR | Le segment est-il situé dans une région de perte d'hétérozygotie? (peut être indépendant des informations du numéro de copie |
 
 ## Specifications
 

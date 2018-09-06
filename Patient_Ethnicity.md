@@ -1,6 +1,6 @@
 # Patient_Ethnicity
 
-## Concept
+## Data Element
 
 | Attribute               | Value                       |
 |:------------------------|:----------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Patient_Ethnicity           |
 | ObjectPropertyLabelEN   | Ethnicity                   |
 | ObjectPropertyLabelFR   | Ethnicité                   |
-| DataElementConceptDefEN | Origine ethnique du patient |
-| DataElementConceptDefFR | Ethnicity of the patient    |
+| DataElementConceptDefEN | Ethnicity of the patient    |
+| DataElementConceptDefFR | Origine ethnique du patient |
 
 ## Specifications
 

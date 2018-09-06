@@ -1,6 +1,6 @@
 # Treatment_LineNumber
 
-## Concept
+## Data Element
 
 | Attribute               | Value                |
 |:------------------------|:---------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_LineNumber |
 | ObjectPropertyLabelEN   | Line Number          |
 | ObjectPropertyLabelFR   | Numéro de ligne      |
-| DataElementConceptDefEN | Ligne de traitement  |
-| DataElementConceptDefFR | Line of treatment    |
+| DataElementConceptDefEN | Line of treatment    |
+| DataElementConceptDefFR | Ligne de traitement  |
 
 ## Specifications
 

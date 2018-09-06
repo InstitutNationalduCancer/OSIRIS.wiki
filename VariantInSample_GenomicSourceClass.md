@@ -1,6 +1,6 @@
 # VariantInSample_GenomicSourceClass
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                            |
 |:------------------------|:---------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | VariantInSample_GenomicSourceClass                                               |
 | ObjectPropertyLabelEN   | Genomic Source Class                                                             |
 | ObjectPropertyLabelFR   | Genomic Source Class                                                             |
-| DataElementConceptDefEN | Classe génomique du variant (par exemple: constitutionel, somatique et prénatal) |
-| DataElementConceptDefFR | Genomic class of the variant (eg: germline, somatic, and prenatal)               |
+| DataElementConceptDefEN | Genomic class of the variant (eg: germline, somatic, and prenatal)               |
+| DataElementConceptDefFR | Classe génomique du variant (par exemple: constitutionel, somatique et prénatal) |
 
 ## Specifications
 

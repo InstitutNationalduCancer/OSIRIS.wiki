@@ -1,6 +1,6 @@
 # CNV_SegmentGenomicStatus
 
-## Concept
+## Data Element
 
 | Attribute               | Value                      |
 |:------------------------|:---------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | CNV_SegmentGenomicStatus   |
 | ObjectPropertyLabelEN   | Segment Genomic Status     |
 | ObjectPropertyLabelFR   | Segment Genomic Status     |
-| DataElementConceptDefEN | Status du nombre de copies |
-| DataElementConceptDefFR | Copy number status         |
+| DataElementConceptDefEN | Copy number status         |
+| DataElementConceptDefFR | Status du nombre de copies |
 
 ## Specifications
 

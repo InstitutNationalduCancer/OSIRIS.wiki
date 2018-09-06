@@ -1,6 +1,6 @@
 # TNM_T
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                               |
 |:------------------------|:--------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TNM_T                                                               |
 | ObjectPropertyLabelEN   | T                                                                   |
 | ObjectPropertyLabelFR   | T                                                                   |
-| DataElementConceptDefEN | Taille de la tumeur, propagation sur le site de la tumeur primitive |
-| DataElementConceptDefFR | Size of the tumor, propagation the site of the primary tumor        |
+| DataElementConceptDefEN | Size of the tumor, propagation the site of the primary tumor        |
+| DataElementConceptDefFR | Taille de la tumeur, propagation sur le site de la tumeur primitive |
 
 ## Specifications
 

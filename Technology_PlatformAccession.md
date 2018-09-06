@@ -1,6 +1,6 @@
 # Technology_PlatformAccession
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Technology_PlatformAccession     |
 | ObjectPropertyLabelEN   | Platform Accession               |
 | ObjectPropertyLabelFR   | Platform Accession               |
-| DataElementConceptDefEN | Identifiant GEO de la plateforme |
-| DataElementConceptDefFR | GEO Identifier of the platform   |
+| DataElementConceptDefEN | GEO Identifier of the platform   |
+| DataElementConceptDefFR | Identifiant GEO de la plateforme |
 
 ## Specifications
 

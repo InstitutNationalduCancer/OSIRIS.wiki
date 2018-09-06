@@ -1,6 +1,6 @@
 # GeneExpression_Value
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | GeneExpression_Value             |
 | ObjectPropertyLabelEN   | Value                            |
 | ObjectPropertyLabelFR   | Value                            |
-| DataElementConceptDefEN | Valeur numérique de l'expression |
-| DataElementConceptDefFR | Numerical value for expression   |
+| DataElementConceptDefEN | Numerical value for expression   |
+| DataElementConceptDefFR | Valeur numérique de l'expression |
 
 ## Specifications
 

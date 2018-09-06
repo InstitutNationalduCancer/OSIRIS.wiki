@@ -1,6 +1,6 @@
 # Biomarker_Unit
 
-## Concept
+## Data Element
 
 | Attribute               | Value                             |
 |:------------------------|:----------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Biomarker_Unit                    |
 | ObjectPropertyLabelEN   | Unit                              |
 | ObjectPropertyLabelFR   | Unité d'expression du marqueur    |
-| DataElementConceptDefEN | Unité d'expression du biomarqueur |
-| DataElementConceptDefFR | Biomarker unit                    |
+| DataElementConceptDefEN | Biomarker unit                    |
+| DataElementConceptDefFR | Unité d'expression du biomarqueur |
 
 ## Specifications
 

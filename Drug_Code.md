@@ -1,6 +1,6 @@
 # Drug_Code
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                             |
 |:------------------------|:------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Drug_Code                                                         |
 | ObjectPropertyLabelEN   | Code                                                              |
 | ObjectPropertyLabelFR   | Code molécule                                                     |
-| DataElementConceptDefEN | Code de la classification thérapeutique (5ème niveau si possible) |
-| DataElementConceptDefFR | Therapeutic classification code (5th level if possible)           |
+| DataElementConceptDefEN | Therapeutic classification code (5th level if possible)           |
+| DataElementConceptDefFR | Code de la classification thérapeutique (5ème niveau si possible) |
 
 ## Specifications
 

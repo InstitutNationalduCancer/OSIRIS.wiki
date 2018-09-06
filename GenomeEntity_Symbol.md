@@ -1,6 +1,6 @@
 # GenomeEntity_Symbol
 
-## Concept
+## Data Element
 
 | Attribute               | Value                |
 |:------------------------|:---------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | GenomeEntity_Symbol  |
 | ObjectPropertyLabelEN   | Symbol               |
 | ObjectPropertyLabelFR   | Symbol               |
-| DataElementConceptDefEN | Symbole Hugo du gène |
-| DataElementConceptDefFR | Hugo gene symbol     |
+| DataElementConceptDefEN | Hugo gene symbol     |
+| DataElementConceptDefFR | Symbole Hugo du gène |
 
 ## Specifications
 

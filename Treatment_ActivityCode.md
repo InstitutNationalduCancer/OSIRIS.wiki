@@ -1,6 +1,6 @@
 # Treatment_ActivityCode
 
-## Concept
+## Data Element
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_ActivityCode       |
 | ObjectPropertyLabelEN   | Activity Code                |
 | ObjectPropertyLabelFR   | Codification de l'acte       |
-| DataElementConceptDefEN | Code CCAM de l'acte          |
-| DataElementConceptDefFR | CCAM code of the medical act |
+| DataElementConceptDefEN | CCAM code of the medical act |
+| DataElementConceptDefFR | Code CCAM de l'acte          |
 
 ## Specifications
 

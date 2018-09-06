@@ -1,6 +1,6 @@
 # Alteration_Cytoband
 
-## Concept
+## Data Element
 
 | Attribute               | Value                      |
 |:------------------------|:---------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Alteration_Cytoband        |
 | ObjectPropertyLabelEN   | Cytoband                   |
 | ObjectPropertyLabelFR   | Cytoband                   |
-| DataElementConceptDefEN | Localisation cytogénétique |
-| DataElementConceptDefFR | Cytogenetic location       |
+| DataElementConceptDefEN | Cytogenetic location       |
+| DataElementConceptDefFR | Localisation cytogénétique |
 
 ## Specifications
 

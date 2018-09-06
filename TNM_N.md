@@ -1,6 +1,6 @@
 # TNM_N
 
-## Concept
+## Data Element
 
 | Attribute               | Value                               |
 |:------------------------|:------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TNM_N                               |
 | ObjectPropertyLabelEN   | N                                   |
 | ObjectPropertyLabelFR   | N                                   |
-| DataElementConceptDefEN | Propagation au niveau ganglionnaire |
-| DataElementConceptDefFR | Propagation at the ganglion level   |
+| DataElementConceptDefEN | Propagation at the ganglion level   |
+| DataElementConceptDefFR | Propagation au niveau ganglionnaire |
 
 ## Specifications
 

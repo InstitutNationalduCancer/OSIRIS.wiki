@@ -1,6 +1,6 @@
 # Biomarker_Value
 
-## Concept
+## Data Element
 
 | Attribute               | Value                 |
 |:------------------------|:----------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Biomarker_Value       |
 | ObjectPropertyLabelEN   | Value                 |
 | ObjectPropertyLabelFR   | Valeur du marqueur    |
-| DataElementConceptDefEN | Valeur du biomarqueur |
-| DataElementConceptDefFR | Biomarker value       |
+| DataElementConceptDefEN | Biomarker value       |
+| DataElementConceptDefFR | Valeur du biomarqueur |
 
 ## Specifications
 

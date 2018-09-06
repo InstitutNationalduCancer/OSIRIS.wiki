@@ -1,6 +1,6 @@
 # TumorPathologyEvent_MorphologyCode
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                    |
 |:------------------------|:-----------------------------------------------------------------------------------------|

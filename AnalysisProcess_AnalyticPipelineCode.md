@@ -1,6 +1,6 @@
 # AnalysisProcess_AnalyticPipelineCode
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                    |
 |:------------------------|:-------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | AnalysisProcess_AnalyticPipelineCode                                     |
 | ObjectPropertyLabelEN   | Analytic Pipeline Code                                                   |
 | ObjectPropertyLabelFR   | Analytic Pipeline Code                                                   |
-| DataElementConceptDefEN | Identifiant du pipeline utilisé pour l'analyse (unique dans le centre)   |
-| DataElementConceptDefFR | Identifier of the pipeline used into the analysis (unique in the center) |
+| DataElementConceptDefEN | Identifier of the pipeline used into the analysis (unique in the center) |
+| DataElementConceptDefFR | Identifiant du pipeline utilisé pour l'analyse (unique dans le centre)   |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # TNM_TNMVersion
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TNM_TNMVersion                   |
 | ObjectPropertyLabelEN   | TNM Version                      |
 | ObjectPropertyLabelFR   | Version du TNM                   |
-| DataElementConceptDefEN | Version de la classification TNM |
-| DataElementConceptDefFR | TNM classification version       |
+| DataElementConceptDefEN | TNM classification version       |
+| DataElementConceptDefFR | Version de la classification TNM |
 
 ## Specifications
 

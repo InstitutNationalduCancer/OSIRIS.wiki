@@ -1,6 +1,6 @@
 # OmicAnalysis_AlgorithmicPloidy
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                    |
 |:------------------------|:-------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | OmicAnalysis_AlgorithmicPloidy                                           |
 | ObjectPropertyLabelEN   | Algorithmic Ploidy                                                       |
 | ObjectPropertyLabelFR   | Algorithmic Ploidy                                                       |
-| DataElementConceptDefEN | Nombre de sets de chromosomes calculé pour une cellules de l'échantillon |
-| DataElementConceptDefFR | Calculated number of sets of chromosomes in a cell of the sample         |
+| DataElementConceptDefEN | Calculated number of sets of chromosomes in a cell of the sample         |
+| DataElementConceptDefFR | Nombre de sets de chromosomes calculé pour une cellules de l'échantillon |
 
 ## Specifications
 

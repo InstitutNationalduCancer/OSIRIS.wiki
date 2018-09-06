@@ -1,6 +1,6 @@
 # Validation_Method
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                   |
 |:------------------------|:--------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Validation_Method                                       |
 | ObjectPropertyLabelEN   | Method                                                  |
 | ObjectPropertyLabelFR   | Method                                                  |
-| DataElementConceptDefEN | Méthode de validation en fonction du type de validation |
-| DataElementConceptDefFR | Validation method depending on the type of validation   |
+| DataElementConceptDefEN | Validation method depending on the type of validation   |
+| DataElementConceptDefFR | Méthode de validation en fonction du type de validation |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # TumorPathologyEvent_Type
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                                                                                                                                           |
 |:------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TumorPathologyEvent_Type                                                                                                                                                                                        |
 | ObjectPropertyLabelEN   | Type                                                                                                                                                                                                            |
 | ObjectPropertyLabelFR   | Type d'événement                                                                                                                                                                                                |
-| DataElementConceptDefEN | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
-| DataElementConceptDefFR | The field "Type" allows to describe the "Cancer" event as a global disease, as well as the various events constituting this disease (primary tumor, local relapse, metastatic relapse...)                       |
+| DataElementConceptDefEN | The field "Type" allows to describe the "Cancer" event as a global disease, as well as the various events constituting this disease (primary tumor, local relapse, metastatic relapse...)                       |
+| DataElementConceptDefFR | Le champ 'Type' permet de décrire à la fois l'événement 'Cancer' en tant que maladie globale que les différents événements constituant cette maladie (Tumeur initiale, Récidive locale, Récidive métastatique). |
 
 ## Specifications
 

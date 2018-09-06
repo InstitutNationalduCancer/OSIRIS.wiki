@@ -1,6 +1,6 @@
 # VariantInSample_PositionReadDepth
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                                |
 |:------------------------|:-------------------------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | VariantInSample_PositionReadDepth                                                    |
 | ObjectPropertyLabelEN   | Position Read Depth                                                                  |
 | ObjectPropertyLabelFR   | Position Read Depth                                                                  |
-| DataElementConceptDefEN | Profondeur totale de séquençage à la position du variant observée dans l'échantillon |
-| DataElementConceptDefFR | Total sequencing depth at the variant position observed in the specimen              |
+| DataElementConceptDefEN | Total sequencing depth at the variant position observed in the specimen              |
+| DataElementConceptDefFR | Profondeur totale de séquençage à la position du variant observée dans l'échantillon |
 
 ## Specifications
 

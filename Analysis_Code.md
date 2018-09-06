@@ -1,6 +1,6 @@
 # Analysis_Code
 
-## Concept
+## Data Element
 
 | Attribute               | Value                    |
 |:------------------------|:-------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Analysis_Code            |
 | ObjectPropertyLabelEN   | Code                     |
 | ObjectPropertyLabelFR   | Code unique de l'analyse |
-| DataElementConceptDefEN | Code de l'analyse        |
-| DataElementConceptDefFR | Code of analysis         |
+| DataElementConceptDefEN | Code of analysis         |
+| DataElementConceptDefFR | Code de l'analyse        |
 
 ## Specifications
 

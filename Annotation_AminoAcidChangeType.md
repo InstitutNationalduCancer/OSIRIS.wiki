@@ -1,6 +1,6 @@
 # Annotation_AminoAcidChangeType
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                     |
 |:------------------------|:----------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_AminoAcidChangeType                            |
 | ObjectPropertyLabelEN   | Amino Acid Change Type                                    |
 | ObjectPropertyLabelFR   | Amino Acid Change Type                                    |
-| DataElementConceptDefEN | Nomenclature HGVS des changements au niveau des protéines |
-| DataElementConceptDefFR | HGVS nomenclature of changes at protein-level             |
+| DataElementConceptDefEN | HGVS nomenclature of changes at protein-level             |
+| DataElementConceptDefFR | Nomenclature HGVS des changements au niveau des protéines |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # BiologicalSample_TopographyCode
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | BiologicalSample_TopographyCode  |
 | ObjectPropertyLabelEN   | Topography Code                  |
 | ObjectPropertyLabelFR   | Code Localisation                |
-| DataElementConceptDefEN | Code de la localisation tumorale |
-| DataElementConceptDefFR | Code of tumor localization       |
+| DataElementConceptDefEN | Code of tumor localization       |
+| DataElementConceptDefFR | Code de la localisation tumorale |
 
 ## Specifications
 

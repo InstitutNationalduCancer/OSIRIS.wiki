@@ -1,6 +1,6 @@
 # RelatedPathology_DiagnosisDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                        |
 |:------------------------|:---------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | RelatedPathology_DiagnosisDate               |
 | ObjectPropertyLabelEN   | Diagnosis Date                               |
 | ObjectPropertyLabelFR   | Date                                         |
-| DataElementConceptDefEN | Date du diagnostic de la pathologie associée |
-| DataElementConceptDefFR | Date of diagnosis for the related disease.   |
+| DataElementConceptDefEN | Date of diagnosis for the related disease.   |
+| DataElementConceptDefFR | Date du diagnostic de la pathologie associée |
 
 ## Specifications
 

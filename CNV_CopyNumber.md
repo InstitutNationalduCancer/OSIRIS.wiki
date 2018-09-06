@@ -1,6 +1,6 @@
 # CNV_CopyNumber
 
-## Concept
+## Data Element
 
 | Attribute               | Value                         |
 |:------------------------|:------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | CNV_CopyNumber                |
 | ObjectPropertyLabelEN   | Copy Number                   |
 | ObjectPropertyLabelFR   | Copy Number                   |
-| DataElementConceptDefEN | Nombre estimé de copies d'ADN |
-| DataElementConceptDefFR | Estimated DNA copy number     |
+| DataElementConceptDefEN | Estimated DNA copy number     |
+| DataElementConceptDefFR | Nombre estimé de copies d'ADN |
 
 ## Specifications
 

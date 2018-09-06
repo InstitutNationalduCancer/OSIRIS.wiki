@@ -1,6 +1,6 @@
 # Alteration_GenomeBuild
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                      |
 |:------------------------|:-------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Alteration_GenomeBuild                     |
 | ObjectPropertyLabelEN   | Genome Build                               |
 | ObjectPropertyLabelFR   | Genome Build                               |
-| DataElementConceptDefEN | Version du génome utilisée comme référence |
-| DataElementConceptDefFR | Genome Build used for reference            |
+| DataElementConceptDefEN | Genome Build used for reference            |
+| DataElementConceptDefFR | Version du génome utilisée comme référence |
 
 ## Specifications
 

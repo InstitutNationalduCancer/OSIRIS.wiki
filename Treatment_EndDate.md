@@ -1,6 +1,6 @@
 # Treatment_EndDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                     |
 |:------------------------|:--------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_EndDate         |
 | ObjectPropertyLabelEN   | End Date                  |
 | ObjectPropertyLabelFR   | Date de fin               |
-| DataElementConceptDefEN | Date de fin du traitement |
-| DataElementConceptDefFR | Date of treatment end     |
+| DataElementConceptDefEN | Date of treatment end     |
+| DataElementConceptDefFR | Date de fin du traitement |
 
 ## Specifications
 

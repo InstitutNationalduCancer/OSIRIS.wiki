@@ -1,6 +1,6 @@
 # Treatment_StartDate
 
-## Concept
+## Data Element
 
 | Attribute               | Value                       |
 |:------------------------|:----------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_StartDate         |
 | ObjectPropertyLabelEN   | Start Date                  |
 | ObjectPropertyLabelFR   | Date de début               |
-| DataElementConceptDefEN | Date de début du traitement |
-| DataElementConceptDefFR | Date of treatment start     |
+| DataElementConceptDefEN | Date of treatment start     |
+| DataElementConceptDefFR | Date de début du traitement |
 
 ## Specifications
 

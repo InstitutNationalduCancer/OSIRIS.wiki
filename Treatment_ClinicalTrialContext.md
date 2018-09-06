@@ -1,6 +1,6 @@
 # Treatment_ClinicalTrialContext
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                 |
 |:------------------------|:------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_ClinicalTrialContext                        |
 | ObjectPropertyLabelEN   | Clinical Trial Context                                |
 | ObjectPropertyLabelFR   | Clinical trial (Yes | No)                             |
-| DataElementConceptDefEN | Traitement effectué dans un contexte d'étude clinique |
-| DataElementConceptDefFR | Treatment performed in a clinical study setting       |
+| DataElementConceptDefEN | Treatment performed in a clinical study setting       |
+| DataElementConceptDefFR | Traitement effectué dans un contexte d'étude clinique |
 
 ## Specifications
 

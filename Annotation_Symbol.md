@@ -1,6 +1,6 @@
 # Annotation_Symbol
 
-## Concept
+## Data Element
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_Symbol                |
 | ObjectPropertyLabelEN   | Symbol                           |
 | ObjectPropertyLabelFR   | Symbol                           |
-| DataElementConceptDefEN | Symbole génétique (HUGO) du gène |
-| DataElementConceptDefFR | Gene symbol (HUGO) of the gene   |
+| DataElementConceptDefEN | Gene symbol (HUGO) of the gene   |
+| DataElementConceptDefFR | Symbole génétique (HUGO) du gène |
 
 ## Specifications
 

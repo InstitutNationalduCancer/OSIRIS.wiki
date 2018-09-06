@@ -1,6 +1,6 @@
 # Annotation_GenomicSequenceVariation
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                     |
 |:------------------------|:----------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_GenomicSequenceVariation                       |
 | ObjectPropertyLabelEN   | Genomic Sequence Variation                                |
 | ObjectPropertyLabelFR   | Genomic Sequence Variation                                |
-| DataElementConceptDefEN | Nomenclature HGVS sur le GenomeReferenceSequenceId choisi |
-| DataElementConceptDefFR | HGVS nomenclature on the given GenomeReferenceSequenceId. |
+| DataElementConceptDefEN | HGVS nomenclature on the given GenomeReferenceSequenceId. |
+| DataElementConceptDefFR | Nomenclature HGVS sur le GenomeReferenceSequenceId choisi |
 
 ## Specifications
 

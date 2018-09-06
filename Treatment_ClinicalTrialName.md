@@ -1,6 +1,6 @@
 # Treatment_ClinicalTrialName
 
-## Concept
+## Data Element
 
 | Attribute               | Value                       |
 |:------------------------|:----------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Treatment_ClinicalTrialName |
 | ObjectPropertyLabelEN   | Clinical Trial Name         |
 | ObjectPropertyLabelFR   | Nom de l'essai clinique     |
-| DataElementConceptDefEN | Nom de l'étude clinique     |
-| DataElementConceptDefFR | Name of the clinical study  |
+| DataElementConceptDefEN | Name of the clinical study  |
+| DataElementConceptDefFR | Nom de l'étude clinique     |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # Fusion_NbSpanningPair
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                        |
 |:------------------------|:---------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Fusion_NbSpanningPair                        |
 | ObjectPropertyLabelEN   | Nb Spanning Pair                             |
 | ObjectPropertyLabelFR   | Nb Spanning Pair                             |
-| DataElementConceptDefEN | Nombre de paires de reads couvrant la fusion |
-| DataElementConceptDefFR | Number of reads pairs spanning the fusion    |
+| DataElementConceptDefEN | Number of reads pairs spanning the fusion    |
+| DataElementConceptDefFR | Nombre de paires de reads couvrant la fusion |
 
 ## Specifications
 

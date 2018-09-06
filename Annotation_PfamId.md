@@ -1,6 +1,6 @@
 # Annotation_PfamId
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                          |
 |:------------------------|:---------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_PfamId                                              |
 | ObjectPropertyLabelEN   | Pfam Id                                                        |
 | ObjectPropertyLabelFR   | Pfam Id                                                        |
-| DataElementConceptDefEN | Identifiant des domaines Pfams liés à la position d'altération |
-| DataElementConceptDefFR | Identifier of Pfams domains related to alteration position     |
+| DataElementConceptDefEN | Identifier of Pfams domains related to alteration position     |
+| DataElementConceptDefFR | Identifiant des domaines Pfams liés à la position d'altération |
 
 ## Specifications
 

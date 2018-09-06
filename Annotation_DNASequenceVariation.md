@@ -1,6 +1,6 @@
 # Annotation_DNASequenceVariation
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                      |
 |:------------------------|:-------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Annotation_DNASequenceVariation            |
 | ObjectPropertyLabelEN   | DNA Sequence Variation                     |
 | ObjectPropertyLabelFR   | DNA Sequence Variation                     |
-| DataElementConceptDefEN | Nomenclature HGVS sur le transcript choisi |
-| DataElementConceptDefFR | HGVS nomenclature on the chosen transcript |
+| DataElementConceptDefEN | HGVS nomenclature on the chosen transcript |
+| DataElementConceptDefFR | Nomenclature HGVS sur le transcript choisi |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # Validation_Status
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                         |
 |:------------------------|:----------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Validation_Status                             |
 | ObjectPropertyLabelEN   | Status                                        |
 | ObjectPropertyLabelFR   | Status                                        |
-| DataElementConceptDefEN | Status de validation de l'altération détectée |
-| DataElementConceptDefFR | Validation status of the detected alteration  |
+| DataElementConceptDefEN | Validation status of the detected alteration  |
+| DataElementConceptDefFR | Status de validation de l'altération détectée |
 
 ## Specifications
 

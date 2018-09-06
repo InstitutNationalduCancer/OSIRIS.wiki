@@ -1,6 +1,6 @@
 # VariantInSample_StrandBias
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                                 |
 |:------------------------|:----------------------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | VariantInSample_StrandBias                                            |
 | ObjectPropertyLabelEN   | Strand Bias                                                           |
 | ObjectPropertyLabelFR   | Strand Bias                                                           |
-| DataElementConceptDefEN | Indication de l'existence d'un biais de brin à la position du variant |
-| DataElementConceptDefFR | Indication of the existence of strand bias at the variant position    |
+| DataElementConceptDefEN | Indication of the existence of strand bias at the variant position    |
+| DataElementConceptDefFR | Indication de l'existence d'un biais de brin à la position du variant |
 
 ## Specifications
 

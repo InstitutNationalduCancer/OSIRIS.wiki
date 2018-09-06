@@ -1,6 +1,6 @@
 # Validation_Type
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                         |
 |:------------------------|:----------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Validation_Type                               |
 | ObjectPropertyLabelEN   | Type                                          |
 | ObjectPropertyLabelFR   | Type                                          |
-| DataElementConceptDefEN | Type de validation de l'altération détectée   |
-| DataElementConceptDefFR | Type of validation of the detected alteration |
+| DataElementConceptDefEN | Type of validation of the detected alteration |
+| DataElementConceptDefFR | Type de validation de l'altération détectée   |
 
 ## Specifications
 

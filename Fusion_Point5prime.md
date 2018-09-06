@@ -1,6 +1,6 @@
 # Fusion_Point5prime
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                                    |
 |:------------------------|:---------------------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Fusion_Point5prime                                       |
 | ObjectPropertyLabelEN   | Point 5 prime                                            |
 | ObjectPropertyLabelFR   | Point 5 prime                                            |
-| DataElementConceptDefEN | Position du point de fusion sur le partenaire en 5 prime |
-| DataElementConceptDefFR | Position of the fusion point on the 5 prime partner      |
+| DataElementConceptDefEN | Position of the fusion point on the 5 prime partner      |
+| DataElementConceptDefFR | Position du point de fusion sur le partenaire en 5 prime |
 
 ## Specifications
 

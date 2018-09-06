@@ -1,6 +1,6 @@
 # Analysis_Type
 
-## Concept
+## Data Element
 
 | Attribute               | Value            |
 |:------------------------|:-----------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Analysis_Type    |
 | ObjectPropertyLabelEN   | Type             |
 | ObjectPropertyLabelFR   | Type d'analyse   |
-| DataElementConceptDefEN | Type d'analyse   |
-| DataElementConceptDefFR | Type of analysis |
+| DataElementConceptDefEN | Type of analysis |
+| DataElementConceptDefFR | Type d'analyse   |
 
 ## Specifications
 

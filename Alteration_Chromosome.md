@@ -1,6 +1,6 @@
 # Alteration_Chromosome
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                      |
 |:------------------------|:-------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Alteration_Chromosome                      |
 | ObjectPropertyLabelEN   | Chromosome                                 |
 | ObjectPropertyLabelFR   | Chromosome                                 |
-| DataElementConceptDefEN | Chromosome contenant l'altération détectée |
-| DataElementConceptDefFR | Chromosome containing the genetic finding  |
+| DataElementConceptDefEN | Chromosome containing the genetic finding  |
+| DataElementConceptDefFR | Chromosome contenant l'altération détectée |
 
 ## Specifications
 

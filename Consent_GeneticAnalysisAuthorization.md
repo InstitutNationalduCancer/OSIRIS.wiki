@@ -1,6 +1,6 @@
 # Consent_GeneticAnalysisAuthorization
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                     |
 |:------------------------|:------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Consent_GeneticAnalysisAuthorization      |
 | ObjectPropertyLabelEN   | Genetic Analysis Authorization            |
 | ObjectPropertyLabelFR   | Autorisation pour des analyses génétiques |
-| DataElementConceptDefEN | Autorisation pour des analyses génétiques |
-| DataElementConceptDefFR | Consent for genetic analysis              |
+| DataElementConceptDefEN | Consent for genetic analysis              |
+| DataElementConceptDefFR | Autorisation pour des analyses génétiques |
 
 ## Specifications
 

@@ -1,6 +1,6 @@
 # BiologicalSample_StorageTemperature
 
-## Concept
+## Data Element
 
 | Attribute               | Value                               |
 |:------------------------|:------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | BiologicalSample_StorageTemperature |
 | ObjectPropertyLabelEN   | Storage Temperature                 |
 | ObjectPropertyLabelFR   | Mode de conservation                |
-| DataElementConceptDefEN | Mode de conservation                |
-| DataElementConceptDefFR | Mode of preservation                |
+| DataElementConceptDefEN | Mode of preservation                |
+| DataElementConceptDefFR | Mode de conservation                |
 
 ## Specifications
 

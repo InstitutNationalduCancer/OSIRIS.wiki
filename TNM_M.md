@@ -1,6 +1,6 @@
 # TNM_M
 
-## Concept
+## Data Element
 
 | Attribute               | Value                                          |
 |:------------------------|:-----------------------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | TNM_M                                          |
 | ObjectPropertyLabelEN   | M                                              |
 | ObjectPropertyLabelFR   | M                                              |
-| DataElementConceptDefEN | Propagation à distance, présence de métastases |
-| DataElementConceptDefFR | Remote propagation, presence of metastases     |
+| DataElementConceptDefEN | Remote propagation, presence of metastases     |
+| DataElementConceptDefFR | Propagation à distance, présence de métastases |
 
 ## Specifications
 

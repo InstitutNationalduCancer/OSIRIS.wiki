@@ -1,6 +1,6 @@
 # Consent_Date
 
-## Concept
+## Data Element
 
 | Attribute               | Value                             |
 |:------------------------|:----------------------------------|
@@ -9,8 +9,8 @@
 | DataElementConcept      | Consent_Date                      |
 | ObjectPropertyLabelEN   | Date                              |
 | ObjectPropertyLabelFR   | Date de signature du consentement |
-| DataElementConceptDefEN | Date de signature du consentement |
-| DataElementConceptDefFR | Date of consent signature         |
+| DataElementConceptDefEN | Date of consent signature         |
+| DataElementConceptDefFR | Date de signature du consentement |
 
 ## Specifications
 
