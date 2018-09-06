@@ -1,0 +1,37 @@
+# Annotation_ReferenceDatabase
+
+## Concept
+
+| Attribute               | Value                        |
+|:------------------------|:-----------------------------|
+| ObjectClass             | Annotation                   |
+| ObjectProperty          | ReferenceDatabase            |
+| DataElementConcept      | Annotation_ReferenceDatabase |
+| ObjectPropertyLabelEN   | Reference Database           |
+| ObjectPropertyLabelFR   | Reference Database           |
+| DataElementConceptDefEN |                              |
+| DataElementConceptDefFR |                              |
+
+## Specifications
+
+| Attribute              | Value    |
+|:-----------------------|:---------|
+| FormatConceptualDomain | String   |
+| Required               | optional |
+
+## Usage
+
+| Attribute   | Value   |
+|:------------|:--------|
+| Examples    |         |
+
+## ConceptualDomain
+
+| ValueMeaning   | LabelValueMeaning   |
+|:---------------|:--------------------|
+| OSIRIS:O91-1   | RefSeq              |
+| OSIRIS:O91-2   | Ensembl             |
+| OSIRIS:O91-3   | SwissProt           |
+| OSIRIS:O91-4   | UniProt             |
+| OSIRIS:O96-1   | Cosmic              |
+| OSIRIS:O96-2   | dbSNP               |
