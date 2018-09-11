@@ -1,6 +1,6 @@
 # Treatment_Type
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value              |
 |:------------------------|:-------------------|

@@ -1,6 +1,6 @@
 # Treatment_StartDate
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                       |
 |:------------------------|:----------------------------|

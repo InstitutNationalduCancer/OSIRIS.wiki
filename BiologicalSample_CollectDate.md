@@ -1,6 +1,6 @@
 # BiologicalSample_CollectDate
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|

@@ -1,6 +1,6 @@
 # Treatment_ActivityCode
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|

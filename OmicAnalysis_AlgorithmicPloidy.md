@@ -1,6 +1,6 @@
 # OmicAnalysis_AlgorithmicPloidy
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                    |
 |:------------------------|:-------------------------------------------------------------------------|

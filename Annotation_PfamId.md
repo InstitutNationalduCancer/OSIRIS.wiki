@@ -1,6 +1,6 @@
 # Annotation_PfamId
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                          |
 |:------------------------|:---------------------------------------------------------------|

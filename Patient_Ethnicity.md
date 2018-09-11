@@ -1,6 +1,6 @@
 # Patient_Ethnicity
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                       |
 |:------------------------|:----------------------------|

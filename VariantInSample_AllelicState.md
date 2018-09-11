@@ -1,6 +1,6 @@
 # VariantInSample_AllelicState
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                           |
 |:------------------------|:----------------------------------------------------------------|

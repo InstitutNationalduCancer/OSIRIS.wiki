@@ -1,6 +1,6 @@
 # Annotation_FusionPrimeEnd
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                           |
 |:------------------------|:------------------------------------------------|

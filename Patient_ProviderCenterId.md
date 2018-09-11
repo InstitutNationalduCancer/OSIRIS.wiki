@@ -1,6 +1,6 @@
 # Patient_ProviderCenterId
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                             |
 |:------------------------|:------------------------------------------------------------------|

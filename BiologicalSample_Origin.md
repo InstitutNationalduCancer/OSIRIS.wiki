@@ -1,6 +1,6 @@
 # BiologicalSample_Origin
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                              |
 |:------------------------|:---------------------------------------------------|

@@ -1,6 +1,6 @@
 # BiologicalSample_SampleExternalAccession
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                    |
 |:------------------------|:-----------------------------------------|

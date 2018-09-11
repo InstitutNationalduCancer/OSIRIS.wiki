@@ -1,6 +1,6 @@
 # OmicAnalysis_NumberOfBreakPoints
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                |
 |:------------------------|:-----------------------------------------------------|

@@ -1,6 +1,6 @@
 # Annotation_Strand
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value             |
 |:------------------------|:------------------|

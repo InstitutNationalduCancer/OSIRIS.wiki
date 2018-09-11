@@ -1,6 +1,6 @@
 # Annotation_Symbol
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|

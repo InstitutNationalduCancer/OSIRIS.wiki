@@ -1,6 +1,6 @@
 # Variant_DNASequenceVariationType
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                             |
 |:------------------------|:--------------------------------------------------|

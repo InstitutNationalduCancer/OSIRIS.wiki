@@ -1,6 +1,6 @@
 # Fusion_NbSpanningPair
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                        |
 |:------------------------|:---------------------------------------------|

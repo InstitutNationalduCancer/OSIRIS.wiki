@@ -1,6 +1,6 @@
 # RelatedPathology_PathologyCode
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                           |
 |:------------------------|:--------------------------------------------------------------------------------|

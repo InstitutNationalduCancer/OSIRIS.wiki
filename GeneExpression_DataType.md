@@ -1,6 +1,6 @@
 # GeneExpression_DataType
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                            |
 |:------------------------|:---------------------------------------------------------------------------------|

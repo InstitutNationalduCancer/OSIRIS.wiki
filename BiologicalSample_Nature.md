@@ -1,6 +1,6 @@
 # BiologicalSample_Nature
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                   |
 |:------------------------|:------------------------|

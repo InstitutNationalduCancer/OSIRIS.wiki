@@ -1,6 +1,6 @@
 # VariantInSample_GenomicSourceClass
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                            |
 |:------------------------|:---------------------------------------------------------------------------------|

@@ -1,6 +1,6 @@
 # Alteration_GenomicStart
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                                         |
 |:------------------------|:----------------------------------------------------------------------------------------------|

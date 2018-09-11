@@ -1,6 +1,6 @@
 # Technology_PlatformName
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                          |
 |:------------------------|:-------------------------------------------------------------------------------|

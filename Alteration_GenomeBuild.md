@@ -1,6 +1,6 @@
 # Alteration_GenomeBuild
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                      |
 |:------------------------|:-------------------------------------------|

@@ -1,6 +1,6 @@
 # Patient_CauseOfDeath
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                            |
 |:------------------------|:-------------------------------------------------|

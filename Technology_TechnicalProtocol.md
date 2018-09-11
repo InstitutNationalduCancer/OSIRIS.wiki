@@ -1,6 +1,6 @@
 # Technology_TechnicalProtocol
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|

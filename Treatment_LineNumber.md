@@ -1,6 +1,6 @@
 # Treatment_LineNumber
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                |
 |:------------------------|:---------------------|

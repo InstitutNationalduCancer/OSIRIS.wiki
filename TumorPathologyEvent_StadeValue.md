@@ -1,6 +1,6 @@
 # TumorPathologyEvent_StadeValue
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                          |
 |:------------------------|:-------------------------------|

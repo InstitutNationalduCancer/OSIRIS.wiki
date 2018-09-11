@@ -1,6 +1,6 @@
 # Annotation_AminoAcidChange
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                  |
 |:------------------------|:-------------------------------------------------------|

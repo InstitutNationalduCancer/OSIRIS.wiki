@@ -1,6 +1,6 @@
 # Drug_Name
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                |
 |:------------------------|:---------------------|

@@ -1,6 +1,6 @@
 # TumorPathologyEvent_HistologicalGradeType
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                      |
 |:------------------------|:-------------------------------------------|

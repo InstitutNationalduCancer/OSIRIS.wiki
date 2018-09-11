@@ -1,6 +1,6 @@
 # VariantInSample_PositionReadDepth
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                                |
 |:------------------------|:-------------------------------------------------------------------------------------|

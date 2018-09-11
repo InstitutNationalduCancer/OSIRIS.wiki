@@ -1,6 +1,6 @@
 # Biomarker_Value
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                 |
 |:------------------------|:----------------------|

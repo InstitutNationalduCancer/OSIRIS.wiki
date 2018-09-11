@@ -1,6 +1,6 @@
 # TumorPathologyEvent_Laterality
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                          |
 |:------------------------|:-----------------------------------------------|

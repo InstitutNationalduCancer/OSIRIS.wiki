@@ -1,6 +1,6 @@
 # AlterationOnSample_Actionability
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                                                 |
 |:------------------------|:------------------------------------------------------------------------------------------------------|

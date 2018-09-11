@@ -1,6 +1,6 @@
 # VariantInSample_StrandBias
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                 |
 |:------------------------|:----------------------------------------------------------------------|

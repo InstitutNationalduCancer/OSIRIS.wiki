@@ -1,6 +1,6 @@
 # Fusion_NbSplitReads
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                        |
 |:------------------------|:---------------------------------------------|

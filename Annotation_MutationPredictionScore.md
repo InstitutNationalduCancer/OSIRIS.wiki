@@ -1,6 +1,6 @@
 # Annotation_MutationPredictionScore
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                          |
 |:------------------------|:-------------------------------------------------------------------------------|

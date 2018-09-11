@@ -1,6 +1,6 @@
 # Annotation_DNASequenceVariation
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                      |
 |:------------------------|:-------------------------------------------|

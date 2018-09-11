@@ -1,6 +1,6 @@
 # Patient_OriginCenterId
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                            |
 |:------------------------|:-------------------------------------------------|

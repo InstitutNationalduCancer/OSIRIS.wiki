@@ -1,6 +1,6 @@
 # Fusion_Point3prime
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                    |
 |:------------------------|:---------------------------------------------------------|

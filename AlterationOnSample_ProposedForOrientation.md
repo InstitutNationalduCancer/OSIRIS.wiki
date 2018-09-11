@@ -1,6 +1,6 @@
 # AlterationOnSample_ProposedForOrientation
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                                       |
 |:------------------------|:--------------------------------------------------------------------------------------------|

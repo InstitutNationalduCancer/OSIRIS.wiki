@@ -1,6 +1,6 @@
 # CNV_CopyNumber
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                         |
 |:------------------------|:------------------------------|

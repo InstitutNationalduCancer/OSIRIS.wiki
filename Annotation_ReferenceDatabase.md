@@ -1,6 +1,6 @@
 # Annotation_ReferenceDatabase
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|

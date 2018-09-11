@@ -1,6 +1,6 @@
 # AnalysisProcess_AnalyticPipelineCode
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                    |
 |:------------------------|:-------------------------------------------------------------------------|

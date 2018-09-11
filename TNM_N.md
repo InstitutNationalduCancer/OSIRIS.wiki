@@ -1,6 +1,6 @@
 # TNM_N
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                               |
 |:------------------------|:------------------------------------|

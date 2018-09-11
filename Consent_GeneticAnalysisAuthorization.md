@@ -1,6 +1,6 @@
 # Consent_GeneticAnalysisAuthorization
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                     |
 |:------------------------|:------------------------------------------|

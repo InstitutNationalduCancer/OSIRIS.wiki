@@ -1,6 +1,6 @@
 # TumorPathologyEvent_G8
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                  |
 |:------------------------|:-----------------------------------------------------------------------|

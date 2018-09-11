@@ -1,6 +1,6 @@
 # TumorPathologyEvent_PerformanceStatus
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                             |
 |:------------------------|:------------------------------------------------------------------|

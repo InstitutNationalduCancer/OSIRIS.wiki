@@ -1,6 +1,6 @@
 # RelatedPathology_PathologyEndDate
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                 |
 |:------------------------|:----------------------------------------------------------------------|

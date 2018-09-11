@@ -1,6 +1,6 @@
 # Treatment_ClinicalTrialId
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                |
 |:------------------------|:-------------------------------------|

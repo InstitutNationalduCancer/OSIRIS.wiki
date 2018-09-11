@@ -1,6 +1,6 @@
 # Technology_PlatformAccession
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|

@@ -1,6 +1,6 @@
 # GenomeEntity_Database
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                 |
 |:------------------------|:--------------------------------------|

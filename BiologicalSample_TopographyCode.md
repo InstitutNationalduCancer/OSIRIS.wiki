@@ -1,6 +1,6 @@
 # BiologicalSample_TopographyCode
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|

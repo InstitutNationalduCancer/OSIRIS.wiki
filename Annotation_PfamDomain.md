@@ -1,6 +1,6 @@
 # Annotation_PfamDomain
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                          |
 |:------------------------|:-----------------------------------------------|

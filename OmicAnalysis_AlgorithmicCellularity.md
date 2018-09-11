@@ -1,6 +1,6 @@
 # OmicAnalysis_AlgorithmicCellularity
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                        |
 |:------------------------|:-------------------------------------------------------------|

@@ -1,6 +1,6 @@
 # Fusion_InFrame
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                              |
 |:------------------------|:---------------------------------------------------|

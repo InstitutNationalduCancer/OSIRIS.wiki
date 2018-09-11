@@ -1,6 +1,6 @@
 # Treatment_SurgeryResectionQuality
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                             |
 |:------------------------|:----------------------------------|

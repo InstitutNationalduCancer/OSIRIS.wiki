@@ -1,6 +1,6 @@
 # Patient_LastNewsStatus
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                      |
 |:------------------------|:---------------------------------------------------------------------------|

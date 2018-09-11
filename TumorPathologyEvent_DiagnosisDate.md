@@ -1,6 +1,6 @@
 # TumorPathologyEvent_DiagnosisDate
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                     |
 |:------------------------|:------------------------------------------|

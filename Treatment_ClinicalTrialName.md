@@ -1,6 +1,6 @@
 # Treatment_ClinicalTrialName
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                       |
 |:------------------------|:----------------------------|

@@ -1,6 +1,6 @@
 # Annotation_RNASequenceVariation
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                                                 |
 |:------------------------|:------------------------------------------------------------------------------------------------------|

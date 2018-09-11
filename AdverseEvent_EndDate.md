@@ -1,6 +1,6 @@
 # AdverseEvent_EndDate
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                       |
 |:------------------------|:------------------------------------------------------------|

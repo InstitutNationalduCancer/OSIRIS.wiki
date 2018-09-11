@@ -1,6 +1,6 @@
 # Treatment_ClinicalTrialContext
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                 |
 |:------------------------|:------------------------------------------------------|

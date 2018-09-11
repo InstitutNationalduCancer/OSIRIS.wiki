@@ -1,6 +1,6 @@
 # Technology_DateOfExperiment
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                  |
 |:------------------------|:---------------------------------------|

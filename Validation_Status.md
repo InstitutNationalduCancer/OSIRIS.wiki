@@ -1,6 +1,6 @@
 # Validation_Status
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                         |
 |:------------------------|:----------------------------------------------|

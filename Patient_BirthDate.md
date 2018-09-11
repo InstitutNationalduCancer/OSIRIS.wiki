@@ -1,6 +1,6 @@
 # Patient_BirthDate
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                        |
 |:------------------------|:-----------------------------|

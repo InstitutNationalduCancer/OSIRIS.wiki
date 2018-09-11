@@ -1,6 +1,6 @@
 # Validation_Method
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                   |
 |:------------------------|:--------------------------------------------------------|

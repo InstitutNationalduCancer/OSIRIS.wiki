@@ -1,6 +1,6 @@
 # BiologicalSample_StorageTemperature
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                               |
 |:------------------------|:------------------------------------|

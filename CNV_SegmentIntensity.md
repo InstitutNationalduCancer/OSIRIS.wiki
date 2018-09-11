@@ -1,6 +1,6 @@
 # CNV_SegmentIntensity
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|

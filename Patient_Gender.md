@@ -1,6 +1,6 @@
 # Patient_Gender
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                 |
 |:------------------------|:----------------------|

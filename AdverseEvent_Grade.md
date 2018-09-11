@@ -1,6 +1,6 @@
 # AdverseEvent_Grade
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                            |
 |:------------------------|:---------------------------------|

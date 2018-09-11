@@ -1,6 +1,6 @@
 # BiologicalSample_TumorCellularity
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                          |
 |:------------------------|:---------------------------------------------------------------|

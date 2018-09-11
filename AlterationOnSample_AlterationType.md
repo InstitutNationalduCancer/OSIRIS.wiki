@@ -1,6 +1,6 @@
 # AlterationOnSample_AlterationType
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                             |
 |:------------------------|:------------------------------------------------------------------|

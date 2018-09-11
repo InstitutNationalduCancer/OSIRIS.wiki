@@ -1,6 +1,6 @@
 # AlterationOnSample_Pathogenicity
 
-## Data Element
+## Data Element Concept
 
 | Attribute               | Value                                                                                            |
 |:------------------------|:-------------------------------------------------------------------------------------------------|
