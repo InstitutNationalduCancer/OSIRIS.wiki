@@ -33,4 +33,4 @@
 | RECIST:PR      | Partial Response    |
 | RECIST:SD      | Stable disease      |
 | RECIST:PD      | Progressive Disease |
-| UMLS:C0439673  | Unknown             |
+| RECIST:NE      | Not evaluable       |

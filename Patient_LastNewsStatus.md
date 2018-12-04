@@ -30,5 +30,5 @@
 | ValueMeaning   | LabelValueMeaning      |
 |:---------------|:-----------------------|
 | UMLS:C2584946  | Alive (finding)        |
-| ULMS:C1546956  | Patient Outcome - Died |
+| UMLS:C1546956  | Patient Outcome - Died |
 | UMLS:C0439673  | Unknown                |

@@ -1,13 +1,13 @@
-# BiologicalSample_ParentSampleExternalAccession
+# BiologicalSample_ParentExternalAccession
 
 ## Data Element Concept
 
 | Attribute               | Value                                                                           |
 |:------------------------|:--------------------------------------------------------------------------------|
 | ObjectClass             | BiologicalSample                                                                |
-| ObjectProperty          | Parent Sample External Accession                                                |
-| DataElementConcept      | BiologicalSample_ParentSampleExternalAccession                                  |
-| ObjectPropertyLabelEN   |                                                                                 |
+| ObjectProperty          | ParentExternalAccession                                                         |
+| DataElementConcept      | BiologicalSample_ParentExternalAccession                                        |
+| ObjectPropertyLabelEN   | Parent sample External Accession                                                |
 | ObjectPropertyLabelFR   | Identifiant unique de l'échantillon parent                                      |
 | DataElementConceptDefEN | Unique identifier of the parent sample (if there is one, example histo#)        |
 | DataElementConceptDefFR | Identifiant unique de l'échantillon parent (s'il en existe un, exemple N°histo) |

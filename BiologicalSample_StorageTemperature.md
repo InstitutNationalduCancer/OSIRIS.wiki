@@ -35,3 +35,4 @@
 | OSIRIS:C60-4   | Between -60 °C and -85 °C           |
 | OSIRIS:C60-5   | Liquid nitrogen, -150 °C to -196 °C |
 | OSIRIS:C60-6   | Other                               |
+| UMLS:C0439673  | Unknown                             |

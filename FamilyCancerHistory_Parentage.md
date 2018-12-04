@@ -16,7 +16,7 @@
 
 | Attribute              | Value                           |
 |:-----------------------|:--------------------------------|
-| FormatConceptualDomain | ld                              |
+| FormatConceptualDomain | String                          |
 | Required               | mandatory if ObjectClass is set |
 
 ## Usage

@@ -57,13 +57,13 @@
 
 ## TNM
 
-| Property                          | Definition EN                                                |
-|:----------------------------------|:-------------------------------------------------------------|
-| [T](wiki/TNM_T)                   | Size of the tumor, propagation the site of the primary tumor |
-| [N](wiki/TNM_N)                   | Propagation at the ganglion level                            |
-| [M](wiki/TNM_M)                   | Remote propagation, presence of metastases                   |
-| [TNMVersion](wiki/TNM_TNMVersion) | TNM classification version                                   |
-| [TNMType](wiki/TNM_TNMType)       | c, p, r,...                                                  |
+| Property                    | Definition EN                                                |
+|:----------------------------|:-------------------------------------------------------------|
+| [T](wiki/TNM_T)             | Size of the tumor, propagation the site of the primary tumor |
+| [N](wiki/TNM_N)             | Propagation at the ganglion level                            |
+| [M](wiki/TNM_M)             | Remote propagation, presence of metastases                   |
+| [Version](wiki/TNM_Version) | TNM classification version                                   |
+| [Type](wiki/TNM_Type)       | c, p, r,...                                                  |
 
 ## Analysis
 
@@ -121,16 +121,16 @@
 
 ## BiologicalSample
 
-| Property                                                                                | Definition EN                                                            |
-|:----------------------------------------------------------------------------------------|:-------------------------------------------------------------------------|
-| [SampleExternalAccession](wiki/BiologicalSample_SampleExternalAccession)                | Unique identifier of the sample                                          |
-| [Parent Sample External Accession](wiki/BiologicalSample_ParentSampleExternalAccession) | Unique identifier of the parent sample (if there is one, example histo#) |
-| [CollectDate](wiki/BiologicalSample_CollectDate)                                        | Date of sampling                                                         |
-| [TopographyCode](wiki/BiologicalSample_TopographyCode)                                  | Code of tumor localization                                               |
-| [Nature](wiki/BiologicalSample_Nature)                                                  | Nature of the sample                                                     |
-| [Origin](wiki/BiologicalSample_Origin)                                                  | Nature of the original sample (Healthy or Tumoral)                       |
-| [StorageTemperature](wiki/BiologicalSample_StorageTemperature)                          | Mode of preservation                                                     |
-| [TumorCellularity](wiki/BiologicalSample_TumorCellularity)                              | Percentage of tumor cells quantified in the sample                       |
+| Property                                                                 | Definition EN                                                            |
+|:-------------------------------------------------------------------------|:-------------------------------------------------------------------------|
+| [ExternalAccession](wiki/BiologicalSample_ExternalAccession)             | Unique identifier of the sample                                          |
+| [ParentExternalAccession](wiki/BiologicalSample_ParentExternalAccession) | Unique identifier of the parent sample (if there is one, example histo#) |
+| [CollectDate](wiki/BiologicalSample_CollectDate)                         | Date of sampling                                                         |
+| [TopographyCode](wiki/BiologicalSample_TopographyCode)                   | Code of tumor localization                                               |
+| [Nature](wiki/BiologicalSample_Nature)                                   | Nature of the sample                                                     |
+| [Origin](wiki/BiologicalSample_Origin)                                   | Nature of the original sample (Healthy or Tumoral)                       |
+| [StorageTemperature](wiki/BiologicalSample_StorageTemperature)           | Mode of preservation                                                     |
+| [TumorCellularity](wiki/BiologicalSample_TumorCellularity)               | Percentage of tumor cells quantified in the sample                       |
 
 ## Technology
 
@@ -199,14 +199,16 @@
 
 ## Fusion
 
-| Property                                     | Definition EN                                                |
-|:---------------------------------------------|:-------------------------------------------------------------|
-| [Type](wiki/Fusion_Type)                     | Type of the fusion event. For eg: translocation, readthrough |
-| [Point5prime](wiki/Fusion_Point5prime)       | Position of the fusion point on the 5 prime partner          |
-| [Point3prime](wiki/Fusion_Point3prime)       | Position of the fusion point on the 3 prime partner          |
-| [InFrame](wiki/Fusion_InFrame)               | Specify whether the fusion is in frame                       |
-| [NbSpanningPair](wiki/Fusion_NbSpanningPair) | Number of reads pairs spanning the fusion                    |
-| [NbSplitReads](wiki/Fusion_NbSplitReads)     | Number of reads containing the fusion point                  |
+| Property                                         | Definition EN                                                |
+|:-------------------------------------------------|:-------------------------------------------------------------|
+| [Type](wiki/Fusion_Type)                         | Type of the fusion event. For eg: translocation, readthrough |
+| [Point5prime](wiki/Fusion_Point5prime)           | Position of the fusion point on the 5 prime partner          |
+| [Chromosome5prime](wiki/Fusion_Chromosome5prime) |                                                              |
+| [Point3prime](wiki/Fusion_Point3prime)           | Position of the fusion point on the 3 prime partner          |
+| [Chromosome3prime](wiki/Fusion_Chromosome3prime) |                                                              |
+| [InFrame](wiki/Fusion_InFrame)                   | Specify whether the fusion is in frame                       |
+| [NbSpanningPair](wiki/Fusion_NbSpanningPair)     | Number of reads pairs spanning the fusion                    |
+| [NbSplitReads](wiki/Fusion_NbSplitReads)         | Number of reads containing the fusion point                  |
 
 ## CNV
 

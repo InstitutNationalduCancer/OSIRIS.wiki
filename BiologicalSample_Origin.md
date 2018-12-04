@@ -31,3 +31,4 @@
 |:---------------|:--------------------|
 | OSIRIS:O59-1   | Normal              |
 | OSIRIS:O59-2   | Tumoral             |
+| UMLS:C0439673  | Unknown             |

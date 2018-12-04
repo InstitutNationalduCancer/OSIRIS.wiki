@@ -27,12 +27,13 @@
 
 ## ConceptualDomain
 
-| ValueMeaning   | LabelValueMeaning               |
-|:---------------|:--------------------------------|
-| UMLS:C0005767  | Blood                           |
-| UMLS:C0032105  | Plasma                          |
-| UMLS:C0085983  | Tumor Cell Line                 |
-| UMLS:C1548793  | Frozen Specimen                 |
-| UMLS:C1519524  | Paraffin Embedded Tissue (FFPE) |
-| UMLS:C0042036  | Urine                           |
-| UMLS:C0439673  | Unknown                         |
+| ValueMeaning   | LabelValueMeaning                 |
+|:---------------|:----------------------------------|
+| UMLS:C0005767  | Blood                             |
+| UMLS:C0032105  | Plasma                            |
+| UMLS:C1321301  | Peripheral Blood Mononuclear Cell |
+| UMLS:C0085983  | Tumor Cell Line                   |
+| UMLS:C1548793  | Frozen Specimen                   |
+| UMLS:C1519524  | Paraffin Embedded Tissue (FFPE)   |
+| UMLS:C0042036  | Urine                             |
+| UMLS:C0439673  | Unknown                           |
