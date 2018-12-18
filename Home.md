@@ -247,7 +247,6 @@
 | [AminoAcidChangeType](wiki/Annotation_AminoAcidChangeType)                 | HGVS nomenclature of changes at protein-level                                                        |
 | [FusionPrimeEnd](wiki/Annotation_FusionPrimeEnd)                           | Prime end of the fusion partner                                                                      |
 | [Strand](wiki/Annotation_Strand)                                           | Strand                                                                                               |
-| [Symbol](wiki/Annotation_Symbol)                                           | Gene symbol (HUGO) of the gene                                                                       |
 
 ## VariantInSample
 
