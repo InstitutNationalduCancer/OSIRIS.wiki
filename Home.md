@@ -234,11 +234,11 @@
 | [ReferenceType](wiki/Annotation_ReferenceType)                             |                                                                                                      |
 | [ReferenceDatabase](wiki/Annotation_ReferenceDatabase)                     |                                                                                                      |
 | [ReferenceValue](wiki/Annotation_ReferenceValue)                           |                                                                                                      |
-| [PfamDomain](wiki/Annotation_PfamDomain)                                   | Pfams domains related to alteration position                                                         |
-| [PfamId](wiki/Annotation_PfamId)                                           | Identifier of Pfams domains related to alteration position                                           |
 | [MutationPredictionAlgorithm](wiki/Annotation_MutationPredictionAlgorithm) | Algorithm to predict the variation effect over the protein                                           |
 | [MutationPredictionValue](wiki/Annotation_MutationPredictionValue)         | Prediction of the variation effect over the protein                                                  |
 | [MutationPredictionScore](wiki/Annotation_MutationPredictionScore)         | Level of confidence of the prediction of the variation effect over the protein                       |
+| [PfamDomain](wiki/Annotation_PfamDomain)                                   | Pfams domains related to alteration position                                                         |
+| [PfamId](wiki/Annotation_PfamId)                                           | Identifier of Pfams domains related to alteration position                                           |
 | [DNARegionName](wiki/Annotation_DNARegionName)                             | Human readable name for the region of interest related to the transcript (eg: exon1, intron1, UTR3') |
 | [DNASequenceVariation](wiki/Annotation_DNASequenceVariation)               | HGVS nomenclature on the chosen transcript                                                           |
 | [AminoAcidChange](wiki/Annotation_AminoAcidChange)                         | HGVS nomenclature on the chosen protein transcript                                                   |
