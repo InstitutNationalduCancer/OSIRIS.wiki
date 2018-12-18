@@ -29,9 +29,9 @@
 
 | ValueMeaning   | LabelValueMeaning   |
 |:---------------|:--------------------|
-| OSIRIS:O24-1   | gene                |
-| OSIRIS:O24-2   | miRNA               |
-| OSIRIS:O24-3   | piRNA               |
-| OSIRIS:O24-4   | mRNA                |
-| OSIRIS:O24-5   | ncRNA               |
-| OSIRIS:O24-6   | ORF                 |
+| UMLS:C0017337  | Gene                |
+| UMLS:C1101610  | miRNA               |
+| UMLS:C1956352  | piRNA               |
+| UMLS:C0035696  | mRNA                |
+| UMLS:C0887909  | ncRNA               |
+| UMLS:C0079941  | ORF                 |

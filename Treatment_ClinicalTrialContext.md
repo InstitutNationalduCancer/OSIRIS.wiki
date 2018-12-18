@@ -24,3 +24,11 @@
 | Attribute   | Value   |
 |:------------|:--------|
 | Examples    |         |
+
+## ConceptualDomain
+
+| ValueMeaning   | LabelValueMeaning   |
+|:---------------|:--------------------|
+| UMLS:C1298908  | No                  |
+| UMLS:C1298907  | Yes                 |
+| UMLS:C0439673  | Unknown             |

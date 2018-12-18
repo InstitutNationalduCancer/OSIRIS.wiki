@@ -45,3 +45,4 @@
 | OSIRIS:O6-14   | Whole genome bisulfite sequencing |
 | OSIRIS:O6-15   | Whole genome sequencing           |
 | OSIRIS:O6-16   | miRNA microarray                  |
+| OSIRIS:O6-OTH  | Other                             |

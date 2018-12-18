@@ -17,7 +17,7 @@
 | Attribute              | Value             |
 |:-----------------------|:------------------|
 | FormatConceptualDomain | String            |
-| Required               | mandatory if gene |
+| Required               | mandatory if Gene |
 
 ## Usage
 

@@ -29,8 +29,9 @@
 
 | ValueMeaning   | LabelValueMeaning   |
 |:---------------|:--------------------|
-| OSIRIS:O13-1   | Haploid             |
-| OSIRIS:O13-2   | Diploid             |
-| OSIRIS:O13-3   | Triploid            |
-| OSIRIS:O13-4   | Tetraploid          |
-| OSIRIS:O13-0   | Not available       |
+| UMLS:C0018590  | Haploid             |
+| UMLS:C0012568  | Diploid             |
+| UMLS:C3536727  | Triploid            |
+| UMLS:C0333694  | Tetraploid          |
+| OSIRIS:O13-OTH | Other               |
+| UMLS:C0439673  | Unknown             |

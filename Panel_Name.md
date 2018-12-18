@@ -29,7 +29,7 @@
 
 | ValueMeaning   | LabelValueMeaning                                    |
 |:---------------|:-----------------------------------------------------|
-| OSIRIS:O10-0   | Not applicable                                       |
+| UMLS:C1272460  | Not applicable                                       |
 | OSIRIS:O10-1   | Ion AmpliSeq Cancer Hotspot Panel v2                 |
 | OSIRIS:O10-2   | Ion AmpliSeq Colon and Lung Cancer Research Panel v2 |
 | OSIRIS:O10-3   | Ion AmpliSeq Comprehensive Cancer Panel              |
@@ -40,3 +40,4 @@
 | OSIRIS:O10-8   | QIAGEN GeneRead DNAseq Targeted Panels V2            |
 | OSIRIS:O10-9   | SAFIR02 Panel                                        |
 | OSIRIS:O10-10  | Mosc3                                                |
+| OSIRIS:010-OTH | Other                                                |

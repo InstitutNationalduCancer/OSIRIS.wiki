@@ -14,10 +14,10 @@
 
 ## Specifications
 
-| Attribute              | Value        |
-|:-----------------------|:-------------|
-| FormatConceptualDomain | Date         |
-| Required               | cle primaire |
+| Attribute              | Value    |
+|:-----------------------|:---------|
+| FormatConceptualDomain | Date     |
+| Required               | optional |
 
 ## Usage
 

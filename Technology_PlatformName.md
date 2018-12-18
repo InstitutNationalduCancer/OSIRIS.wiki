@@ -117,3 +117,5 @@
 | OSIRIS:O7-86   | Digital PCR                                        |
 | OSIRIS:O7-87   | NextSeq 500                                        |
 | OSIRIS:O7-88   | NovaSeq                                            |
+| OSIRIS:O7-OTH  | Other                                              |
+| UMLS:C0439673  | Unknown                                            |

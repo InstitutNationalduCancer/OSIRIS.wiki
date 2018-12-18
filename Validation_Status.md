@@ -14,10 +14,10 @@
 
 ## Specifications
 
-| Attribute              | Value     |
-|:-----------------------|:----------|
-| FormatConceptualDomain | String    |
-| Required               | mandatory |
+| Attribute              | Value                           |
+|:-----------------------|:--------------------------------|
+| FormatConceptualDomain | String                          |
+| Required               | mandatory if ObjectClass is set |
 
 ## Usage
 

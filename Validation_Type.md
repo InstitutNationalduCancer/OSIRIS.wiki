@@ -14,16 +14,16 @@
 
 ## Specifications
 
-| Attribute              | Value     |
-|:-----------------------|:----------|
-| FormatConceptualDomain | String    |
-| Required               | mandatory |
+| Attribute              | Value                           |
+|:-----------------------|:--------------------------------|
+| FormatConceptualDomain | String                          |
+| Required               | mandatory if ObjectClass is set |
 
 ## Usage
 
-| Attribute   | Value        |
-|:------------|:-------------|
-| Examples    | Experimental |
+| Attribute   | Value                      |
+|:------------|:---------------------------|
+| Examples    | Experimental, by biologist |
 
 ## ConceptualDomain
 

@@ -56,3 +56,4 @@
 | OSIRIS:O19-1    | MT                  |
 | OSIRIS:O19-2    | viral               |
 | OSIRIS:O19-3    | bacterial           |
+| UMLS:C0439673   | Unknown             |
