@@ -2,15 +2,15 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                     |
-|:------------------------|:----------------------------------------------------------|
-| ObjectClass             | Annotation                                                |
-| ObjectProperty          | AminoAcidChangeType                                       |
-| DataElementConcept      | Annotation_AminoAcidChangeType                            |
-| ObjectPropertyLabelEN   | Amino Acid Change Type                                    |
-| ObjectPropertyLabelFR   | Amino Acid Change Type                                    |
-| DataElementConceptDefEN | HGVS nomenclature of changes at protein-level             |
-| DataElementConceptDefFR | Nomenclature HGVS des changements au niveau des protéines |
+| Attribute               | Value                                                |
+|:------------------------|:-----------------------------------------------------|
+| ObjectClass             | Annotation                                           |
+| ObjectProperty          | AminoAcidChangeType                                  |
+| DataElementConcept      | Annotation_AminoAcidChangeType                       |
+| ObjectPropertyLabelEN   | Amino Acid Change Type                               |
+| ObjectPropertyLabelFR   | Amino Acid Change Type                               |
+| DataElementConceptDefEN | nomenclature of changes at protein-level             |
+| DataElementConceptDefFR | Nomenclature des changements au niveau des protéines |
 
 ## Specifications
 

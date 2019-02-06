@@ -31,3 +31,5 @@
 |:---------------|:---------------------|
 | OSIRIS:O84-1   | RawExpression        |
 | OSIRIS:O84-2   | NormalizedExpression |
+| OSIRIS:O84-3   | TPMExpression        |
+| OSIRIS:O84-4   | RPKMExpression       |

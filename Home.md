@@ -218,6 +218,7 @@
 | [SegmentGenomicStatus](wiki/CNV_SegmentGenomicStatus) | Copy number status                                                                                              |
 | [CopyNumber](wiki/CNV_CopyNumber)                     | Estimated DNA copy number                                                                                       |
 | [LOH](wiki/CNV_LOH)                                   | Is the segment located in a region of loss of heterozygosity ? (can be independant from copy number information |
+| [SegmentSize](wiki/CNV_SegmentSize)                   |                                                                                                                 |
 
 ## Variant
 
@@ -244,9 +245,10 @@
 | [AminoAcidChange](wiki/Annotation_AminoAcidChange)                         | HGVS nomenclature on the chosen protein transcript                                                   |
 | [GenomicSequenceVariation](wiki/Annotation_GenomicSequenceVariation)       | HGVS nomenclature on the given GenomeReferenceSequenceId.                                            |
 | [RNASequenceVariation](wiki/Annotation_RNASequenceVariation)               | HGVS nomenclature on the given TranscriptReferenceSequenceId and experimentely observed on RNA.      |
-| [AminoAcidChangeType](wiki/Annotation_AminoAcidChangeType)                 | HGVS nomenclature of changes at protein-level                                                        |
+| [AminoAcidChangeType](wiki/Annotation_AminoAcidChangeType)                 | nomenclature of changes at protein-level                                                             |
 | [FusionPrimeEnd](wiki/Annotation_FusionPrimeEnd)                           | Prime end of the fusion partner                                                                      |
 | [Strand](wiki/Annotation_Strand)                                           | Strand                                                                                               |
+| [OnSplicingSite](wiki/Annotation_OnSplicingSite)                           | Indicate wether the variant is on a splicing site                                                    |
 
 ## VariantInSample
 

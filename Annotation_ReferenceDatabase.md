@@ -14,10 +14,10 @@
 
 ## Specifications
 
-| Attribute              | Value    |
-|:-----------------------|:---------|
-| FormatConceptualDomain | String   |
-| Required               | optional |
+| Attribute              | Value                                    |
+|:-----------------------|:-----------------------------------------|
+| FormatConceptualDomain | String                                   |
+| Required               | mandatory if DNASequenceVariation is set |
 
 ## Usage
 
@@ -35,6 +35,7 @@
 | OSIRIS:O91-4   | UniProt             |
 | OSIRIS:O96-1   | Cosmic              |
 | OSIRIS:O96-2   | dbSNP               |
+| OSIRIS:O96-3   | ClinVar             |
 | OSIRIS:O42-1   | ChimerDb            |
 | OSIRIS:O42-2   | Oncofuse            |
 | OSIRIS:O42-3   | Mittelman DB        |

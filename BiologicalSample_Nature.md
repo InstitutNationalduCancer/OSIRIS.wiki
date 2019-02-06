@@ -31,6 +31,9 @@
 |:---------------|:----------------------------------|
 | UMLS:C0005767  | Blood                             |
 | UMLS:C0032105  | Plasma                            |
+| UMLS:C0033684  | Protein                           |
+| UMLS:C0035668  | RNA                               |
+| UMLS:C0012854  | DNA                               |
 | UMLS:C1321301  | Peripheral Blood Mononuclear Cell |
 | UMLS:C0085983  | Tumor Cell Line                   |
 | UMLS:C1548793  | Frozen Specimen                   |

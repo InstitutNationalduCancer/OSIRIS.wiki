@@ -16,7 +16,7 @@
 
 | Attribute              | Value     |
 |:-----------------------|:----------|
-| FormatConceptualDomain | String    |
+| FormatConceptualDomain | Integer   |
 | Required               | mandatory |
 
 ## Usage

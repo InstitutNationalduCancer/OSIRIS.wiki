@@ -31,3 +31,4 @@
 |:---------------|:--------------------|
 | OSIRIS:O63-1   | SIFT                |
 | OSIRIS:O63-2   | POLYPHEN2_HDIV      |
+| OSIRIS:O63-3   | MutationTaster      |
