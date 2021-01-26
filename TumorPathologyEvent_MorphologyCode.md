@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Morphology Code                                                                          |
 | ObjectPropertyLabelFR   | Code Morphologie / Lésion                                                                |
 | DataElementConceptDefEN | Code international de la lésion / type histologique / morphologie de l'événement tumoral |
-| DataElementConceptDefFR | Code international de la lésion / type histologique / morphologie de l'événement tumoral |
+| DataElementConceptDefFR | International lesion code / Histological type / Tumor morphology                         |
 
 ## Specifications
 
