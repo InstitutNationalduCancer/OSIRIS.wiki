@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Stade Type                    |
 | ObjectPropertyLabelFR   | StadeType                     |
 | DataElementConceptDefEN | List of stage scales          |
-| DataElementConceptDefFR | Liste des échelles de stade   |
+| DataElementConceptDefFR | Liste des échelles de stade  |
 
 ## Specifications
 

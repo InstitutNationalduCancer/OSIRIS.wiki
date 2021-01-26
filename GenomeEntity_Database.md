@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                 |
-|:------------------------|:--------------------------------------|
-| ObjectClass             | GenomeEntity                          |
-| ObjectProperty          | Database                              |
-| DataElementConcept      | GenomeEntity_Database                 |
-| ObjectPropertyLabelEN   | Database                              |
-| ObjectPropertyLabelFR   | Database                              |
-| DataElementConceptDefEN | Database of the genome entity         |
+| Attribute               | Value                                    |
+|:------------------------|:-----------------------------------------|
+| ObjectClass             | GenomeEntity                             |
+| ObjectProperty          | Database                                 |
+| DataElementConcept      | GenomeEntity_Database                    |
+| ObjectPropertyLabelEN   | Database                                 |
+| ObjectPropertyLabelFR   | Database                                 |
+| DataElementConceptDefEN | Database of the genome entity            |
 | DataElementConceptDefFR | Base de données de l'entité génomique |
 
 ## Specifications

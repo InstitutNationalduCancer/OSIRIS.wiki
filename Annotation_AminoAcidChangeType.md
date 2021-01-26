@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                |
-|:------------------------|:-----------------------------------------------------|
-| ObjectClass             | Annotation                                           |
-| ObjectProperty          | AminoAcidChangeType                                  |
-| DataElementConcept      | Annotation_AminoAcidChangeType                       |
-| ObjectPropertyLabelEN   | Amino Acid Change Type                               |
-| ObjectPropertyLabelFR   | Amino Acid Change Type                               |
-| DataElementConceptDefEN | nomenclature of changes at protein-level             |
+| Attribute               | Value                                                 |
+|:------------------------|:------------------------------------------------------|
+| ObjectClass             | Annotation                                            |
+| ObjectProperty          | AminoAcidChangeType                                   |
+| DataElementConcept      | Annotation_AminoAcidChangeType                        |
+| ObjectPropertyLabelEN   | Amino Acid Change Type                                |
+| ObjectPropertyLabelFR   | Amino Acid Change Type                                |
+| DataElementConceptDefEN | nomenclature of changes at protein-level              |
 | DataElementConceptDefFR | Nomenclature des changements au niveau des protéines |
 
 ## Specifications

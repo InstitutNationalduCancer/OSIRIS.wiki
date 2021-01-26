@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                             |
-|:------------------------|:----------------------------------|
-| ObjectClass             | Biomarker                         |
-| ObjectProperty          | Unit                              |
-| DataElementConcept      | Biomarker_Unit                    |
-| ObjectPropertyLabelEN   | Unit                              |
+| Attribute               | Value                              |
+|:------------------------|:-----------------------------------|
+| ObjectClass             | Biomarker                          |
+| ObjectProperty          | Unit                               |
+| DataElementConcept      | Biomarker_Unit                     |
+| ObjectPropertyLabelEN   | Unit                               |
 | ObjectPropertyLabelFR   | Unité d'expression du marqueur    |
-| DataElementConceptDefEN | Biomarker unit                    |
+| DataElementConceptDefEN | Biomarker unit                     |
 | DataElementConceptDefFR | Unité d'expression du biomarqueur |
 
 ## Specifications

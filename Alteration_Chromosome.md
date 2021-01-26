@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                      |
-|:------------------------|:-------------------------------------------|
-| ObjectClass             | Alteration                                 |
-| ObjectProperty          | Chromosome                                 |
-| DataElementConcept      | Alteration_Chromosome                      |
-| ObjectPropertyLabelEN   | Chromosome                                 |
-| ObjectPropertyLabelFR   | Chromosome                                 |
-| DataElementConceptDefEN | Chromosome containing the genetic finding  |
+| Attribute               | Value                                         |
+|:------------------------|:----------------------------------------------|
+| ObjectClass             | Alteration                                    |
+| ObjectProperty          | Chromosome                                    |
+| DataElementConcept      | Alteration_Chromosome                         |
+| ObjectPropertyLabelEN   | Chromosome                                    |
+| ObjectPropertyLabelFR   | Chromosome                                    |
+| DataElementConceptDefEN | Chromosome containing the genetic finding     |
 | DataElementConceptDefFR | Chromosome contenant l'altération détectée |
 
 ## Specifications

@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Mutation Prediction Score                                                      |
 | ObjectPropertyLabelFR   | Mutation Prediction Score                                                      |
 | DataElementConceptDefEN | Level of confidence of the prediction of the variation effect over the protein |
-| DataElementConceptDefFR | Niveau de confiance de la prédiction de l'effet de variation sur la protéine   |
+| DataElementConceptDefFR | Niveau de confiance de la prédiction de l'effet de variation sur la protéine |
 
 ## Specifications
 

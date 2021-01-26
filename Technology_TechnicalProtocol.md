@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Technical Protocol               |
 | ObjectPropertyLabelFR   | Technical Protocol               |
 | DataElementConceptDefEN | Protocol used for the experiment |
-| DataElementConceptDefFR | Protocole de l'expérience        |
+| DataElementConceptDefFR | Protocole de l'expérience       |
 
 ## Specifications
 

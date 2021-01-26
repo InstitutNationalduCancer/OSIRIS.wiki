@@ -8,9 +8,9 @@
 | ObjectProperty          | DeathDate                    |
 | DataElementConcept      | Patient_DeathDate            |
 | ObjectPropertyLabelEN   | Death Date                   |
-| ObjectPropertyLabelFR   | Date de décès                |
+| ObjectPropertyLabelFR   | Date de décès              |
 | DataElementConceptDefEN | Date of death of the patient |
-| DataElementConceptDefFR | Date de décès du patient     |
+| DataElementConceptDefFR | Date de décès du patient   |
 
 ## Specifications
 

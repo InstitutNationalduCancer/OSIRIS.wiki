@@ -8,9 +8,9 @@
 | ObjectProperty          | Name                 |
 | DataElementConcept      | Drug_Name            |
 | ObjectPropertyLabelEN   | Name                 |
-| ObjectPropertyLabelFR   | Nom de la molécule   |
+| ObjectPropertyLabelFR   | Nom de la molécule  |
 | DataElementConceptDefEN | Name of the molecule |
-| DataElementConceptDefFR | Nom de la molécule   |
+| DataElementConceptDefFR | Nom de la molécule  |
 
 ## Specifications
 

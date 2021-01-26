@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                            |
-|:------------------------|:---------------------------------|
-| ObjectClass             | AdverseEvent                     |
-| ObjectProperty          | Grade                            |
-| DataElementConcept      | AdverseEvent_Grade               |
-| ObjectPropertyLabelEN   | Grade                            |
-| ObjectPropertyLabelFR   | Grade                            |
-| DataElementConceptDefEN | Grade of the adverse event       |
+| Attribute               | Value                              |
+|:------------------------|:-----------------------------------|
+| ObjectClass             | AdverseEvent                       |
+| ObjectProperty          | Grade                              |
+| DataElementConcept      | AdverseEvent_Grade                 |
+| ObjectPropertyLabelEN   | Grade                              |
+| ObjectPropertyLabelFR   | Grade                              |
+| DataElementConceptDefEN | Grade of the adverse event         |
 | DataElementConceptDefFR | Grade de l'évenement indésirable |
 
 ## Specifications

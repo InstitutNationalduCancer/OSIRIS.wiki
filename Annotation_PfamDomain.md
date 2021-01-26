@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                          |
-|:------------------------|:-----------------------------------------------|
-| ObjectClass             | Annotation                                     |
-| ObjectProperty          | PfamDomain                                     |
-| DataElementConcept      | Annotation_PfamDomain                          |
-| ObjectPropertyLabelEN   | Pfam Domain                                    |
-| ObjectPropertyLabelFR   | Pfam Domain                                    |
-| DataElementConceptDefEN | Pfams domains related to alteration position   |
+| Attribute               | Value                                             |
+|:------------------------|:--------------------------------------------------|
+| ObjectClass             | Annotation                                        |
+| ObjectProperty          | PfamDomain                                        |
+| DataElementConcept      | Annotation_PfamDomain                             |
+| ObjectPropertyLabelEN   | Pfam Domain                                       |
+| ObjectPropertyLabelFR   | Pfam Domain                                       |
+| DataElementConceptDefEN | Pfams domains related to alteration position      |
 | DataElementConceptDefFR | Domaines Pfams liés à la position d'altération |
 
 ## Specifications

@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                        |
-|:------------------------|:-------------------------------------------------------------|
-| ObjectClass             | OmicAnalysis                                                 |
-| ObjectProperty          | AlgorithmicCellularity                                       |
-| DataElementConcept      | OmicAnalysis_AlgorithmicCellularity                          |
-| ObjectPropertyLabelEN   | Algorithmic Cellularity                                      |
-| ObjectPropertyLabelFR   | Algorithmic Cellularity                                      |
-| DataElementConceptDefEN | Calculated percentage of tumor cells in sample               |
+| Attribute               | Value                                                          |
+|:------------------------|:---------------------------------------------------------------|
+| ObjectClass             | OmicAnalysis                                                   |
+| ObjectProperty          | AlgorithmicCellularity                                         |
+| DataElementConcept      | OmicAnalysis_AlgorithmicCellularity                            |
+| ObjectPropertyLabelEN   | Algorithmic Cellularity                                        |
+| ObjectPropertyLabelFR   | Algorithmic Cellularity                                        |
+| DataElementConceptDefEN | Calculated percentage of tumor cells in sample                 |
 | DataElementConceptDefFR | Pourcentage de cellules tumorales calculé pour l'échantillon |
 
 ## Specifications

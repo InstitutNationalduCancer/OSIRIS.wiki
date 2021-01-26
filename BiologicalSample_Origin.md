@@ -2,15 +2,15 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                              |
-|:------------------------|:---------------------------------------------------|
-| ObjectClass             | BiologicalSample                                   |
-| ObjectProperty          | Origin                                             |
-| DataElementConcept      | BiologicalSample_Origin                            |
-| ObjectPropertyLabelEN   | Origin                                             |
-| ObjectPropertyLabelFR   | Nature du prélèvement (tumoral / sain)             |
-| DataElementConceptDefEN | Nature of the original sample (Healthy or Tumoral) |
-| DataElementConceptDefFR | Nature du prélèvement d'origine (Sain ou Tumoral)  |
+| Attribute               | Value                                               |
+|:------------------------|:----------------------------------------------------|
+| ObjectClass             | BiologicalSample                                    |
+| ObjectProperty          | Origin                                              |
+| DataElementConcept      | BiologicalSample_Origin                             |
+| ObjectPropertyLabelEN   | Origin                                              |
+| ObjectPropertyLabelFR   | Nature du prélèvement (tumoral / sain)            |
+| DataElementConceptDefEN | Nature of the original sample (Healthy or Tumoral)  |
+| DataElementConceptDefFR | Nature du prélèvement d'origine (Sain ou Tumoral) |
 
 ## Specifications
 

@@ -8,9 +8,9 @@
 | ObjectProperty          | CauseOfDeath                                     |
 | DataElementConcept      | Patient_CauseOfDeath                             |
 | ObjectPropertyLabelEN   | Cause of death                                   |
-| ObjectPropertyLabelFR   | Cause de décès                                   |
+| ObjectPropertyLabelFR   | Cause de décès                                 |
 | DataElementConceptDefEN | Description of the cause of death of the patient |
-| DataElementConceptDefFR | Descriptif de la cause de décès du patient       |
+| DataElementConceptDefFR | Descriptif de la cause de décès du patient     |
 
 ## Specifications
 

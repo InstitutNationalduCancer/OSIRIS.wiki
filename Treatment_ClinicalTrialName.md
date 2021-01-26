@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Clinical Trial Name         |
 | ObjectPropertyLabelFR   | Nom de l'essai clinique     |
 | DataElementConceptDefEN | Name of the clinical study  |
-| DataElementConceptDefFR | Nom de l'étude clinique     |
+| DataElementConceptDefFR | Nom de l'étude clinique    |
 
 ## Specifications
 

@@ -2,15 +2,15 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                         |
-|:------------------------|:----------------------------------------------|
-| ObjectClass             | Validation                                    |
-| ObjectProperty          | Type                                          |
-| DataElementConcept      | Validation_Type                               |
-| ObjectPropertyLabelEN   | Type                                          |
-| ObjectPropertyLabelFR   | Type                                          |
-| DataElementConceptDefEN | Type of validation of the detected alteration |
-| DataElementConceptDefFR | Type de validation de l'altération détectée   |
+| Attribute               | Value                                          |
+|:------------------------|:-----------------------------------------------|
+| ObjectClass             | Validation                                     |
+| ObjectProperty          | Type                                           |
+| DataElementConcept      | Validation_Type                                |
+| ObjectPropertyLabelEN   | Type                                           |
+| ObjectPropertyLabelFR   | Type                                           |
+| DataElementConceptDefEN | Type of validation of the detected alteration  |
+| DataElementConceptDefFR | Type de validation de l'altération détectée |
 
 ## Specifications
 

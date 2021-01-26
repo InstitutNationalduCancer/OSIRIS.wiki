@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                  |
-|:------------------------|:---------------------------------------|
-| ObjectClass             | ResponseEvaluation                     |
-| ObjectProperty          | Status                                 |
-| DataElementConcept      | ResponseEvaluation_Status              |
-| ObjectPropertyLabelEN   | Status                                 |
-| ObjectPropertyLabelFR   | Statut de l'évaluation de la réponse   |
-| DataElementConceptDefEN | Assessment of treatment response       |
+| Attribute               | Value                                   |
+|:------------------------|:----------------------------------------|
+| ObjectClass             | ResponseEvaluation                      |
+| ObjectProperty          | Status                                  |
+| DataElementConcept      | ResponseEvaluation_Status               |
+| ObjectPropertyLabelEN   | Status                                  |
+| ObjectPropertyLabelFR   | Statut de l'évaluation de la réponse  |
+| DataElementConceptDefEN | Assessment of treatment response        |
 | DataElementConceptDefFR | Evaluation de la réponse au traitement |
 
 ## Specifications

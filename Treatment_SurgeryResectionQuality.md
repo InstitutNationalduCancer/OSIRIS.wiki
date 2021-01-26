@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                             |
-|:------------------------|:----------------------------------|
-| ObjectClass             | Treatment                         |
-| ObjectProperty          | SurgeryResectionQuality           |
-| DataElementConcept      | Treatment_SurgeryResectionQuality |
-| ObjectPropertyLabelEN   | Surgery Resection Quality         |
+| Attribute               | Value                               |
+|:------------------------|:------------------------------------|
+| ObjectClass             | Treatment                           |
+| ObjectProperty          | SurgeryResectionQuality             |
+| DataElementConcept      | Treatment_SurgeryResectionQuality   |
+| ObjectPropertyLabelEN   | Surgery Resection Quality           |
 | ObjectPropertyLabelFR   | Qualité de la résection (anapath) |
-| DataElementConceptDefEN | Quality of resection (anapath)    |
+| DataElementConceptDefEN | Quality of resection (anapath)      |
 | DataElementConceptDefFR | Qualité de la résection (anapath) |
 
 ## Specifications

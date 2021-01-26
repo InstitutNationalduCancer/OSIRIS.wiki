@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                                                                                                |
-|:------------------------|:-------------------------------------------------------------------------------------------------------------------------------------|
-| ObjectClass             | AdverseEvent                                                                                                                         |
-| ObjectProperty          | Code                                                                                                                                 |
-| DataElementConcept      | AdverseEvent_Code                                                                                                                    |
-| ObjectPropertyLabelEN   | Code                                                                                                                                 |
-| ObjectPropertyLabelFR   | Code de l'événement indésirable                                                                                                      |
-| DataElementConceptDefEN | International code of the adverse event occurring during treatment (excluding other cancer), only the first 4 letters.               |
+| Attribute               | Value                                                                                                                                    |
+|:------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|
+| ObjectClass             | AdverseEvent                                                                                                                             |
+| ObjectProperty          | Code                                                                                                                                     |
+| DataElementConcept      | AdverseEvent_Code                                                                                                                        |
+| ObjectPropertyLabelEN   | Code                                                                                                                                     |
+| ObjectPropertyLabelFR   | Code de l'événement indésirable                                                                                                       |
+| DataElementConceptDefEN | International code of the adverse event occurring during treatment (excluding other cancer), only the first 4 letters.                   |
 | DataElementConceptDefFR | Code international de l'événement indésirable survenu en cours de traitement (hors autre cancer), seulement les 4 premières lettres. |
 
 ## Specifications

@@ -2,15 +2,15 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                                 |
-|:------------------------|:----------------------------------------------------------------------|
-| ObjectClass             | FamilyCancerHistory                                                   |
-| ObjectProperty          | TopographyCode                                                        |
-| DataElementConcept      | FamilyCancerHistory_TopographyCode                                    |
-| ObjectPropertyLabelEN   | Topography Code                                                       |
-| ObjectPropertyLabelFR   | Code Localisation                                                     |
-| DataElementConceptDefEN | International code for the localization of the oncologic primary site |
-| DataElementConceptDefFR | Code international de la localisation de l'antécédent carcinologique  |
+| Attribute               | Value                                                                  |
+|:------------------------|:-----------------------------------------------------------------------|
+| ObjectClass             | FamilyCancerHistory                                                    |
+| ObjectProperty          | TopographyCode                                                         |
+| DataElementConcept      | FamilyCancerHistory_TopographyCode                                     |
+| ObjectPropertyLabelEN   | Topography Code                                                        |
+| ObjectPropertyLabelFR   | Code Localisation                                                      |
+| DataElementConceptDefEN | International code for the localization of the oncologic primary site  |
+| DataElementConceptDefFR | Code international de la localisation de l'antécédent carcinologique |
 
 ## Specifications
 

@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                        |
-|:------------------------|:-------------------------------------------------------------|
-| ObjectClass             | Annotation                                                   |
-| ObjectProperty          | MutationPredictionAlgorithm                                  |
-| DataElementConcept      | Annotation_MutationPredictionAlgorithm                       |
-| ObjectPropertyLabelEN   | Mutation Prediction Algorithm                                |
-| ObjectPropertyLabelFR   | Mutation Prediction Algorithm                                |
-| DataElementConceptDefEN | Algorithm to predict the variation effect over the protein   |
+| Attribute               | Value                                                          |
+|:------------------------|:---------------------------------------------------------------|
+| ObjectClass             | Annotation                                                     |
+| ObjectProperty          | MutationPredictionAlgorithm                                    |
+| DataElementConcept      | Annotation_MutationPredictionAlgorithm                         |
+| ObjectPropertyLabelEN   | Mutation Prediction Algorithm                                  |
+| ObjectPropertyLabelFR   | Mutation Prediction Algorithm                                  |
+| DataElementConceptDefEN | Algorithm to predict the variation effect over the protein     |
 | DataElementConceptDefFR | Algorithme pour prédire l'effet de variation sur la protéine |
 
 ## Specifications

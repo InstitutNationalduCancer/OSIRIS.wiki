@@ -52,7 +52,7 @@
 | [StadeValue](wiki/TumorPathologyEvent_StadeValue)                         | Stage value                                                                                                                                                                               |
 | [DiagnosisDate](wiki/TumorPathologyEvent_DiagnosisDate)                   | Date of diagnosis of the tumor event                                                                                                                                                      |
 | [TopographyCode](wiki/TumorPathologyEvent_TopographyCode)                 | Localisation of the primary tumor                                                                                                                                                         |
-| [MorphologyCode](wiki/TumorPathologyEvent_MorphologyCode)                 | Code international de la lésion / type histologique / morphologie de l'événement tumoral                                                                                                  |
+| [MorphologyCode](wiki/TumorPathologyEvent_MorphologyCode)                 | International lesion code / Histological type / Tumor morphology                                                                                                                          |
 | [Laterality](wiki/TumorPathologyEvent_Laterality)                         | Laterality of location (if it exists)                                                                                                                                                     |
 
 ## TNM

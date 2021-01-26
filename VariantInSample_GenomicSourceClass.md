@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                                            |
-|:------------------------|:---------------------------------------------------------------------------------|
-| ObjectClass             | VariantInSample                                                                  |
-| ObjectProperty          | GenomicSourceClass                                                               |
-| DataElementConcept      | VariantInSample_GenomicSourceClass                                               |
-| ObjectPropertyLabelEN   | Genomic Source Class                                                             |
-| ObjectPropertyLabelFR   | Genomic Source Class                                                             |
-| DataElementConceptDefEN | Genomic class of the variant (eg: germline, somatic, and prenatal)               |
+| Attribute               | Value                                                                              |
+|:------------------------|:-----------------------------------------------------------------------------------|
+| ObjectClass             | VariantInSample                                                                    |
+| ObjectProperty          | GenomicSourceClass                                                                 |
+| DataElementConcept      | VariantInSample_GenomicSourceClass                                                 |
+| ObjectPropertyLabelEN   | Genomic Source Class                                                               |
+| ObjectPropertyLabelFR   | Genomic Source Class                                                               |
+| DataElementConceptDefEN | Genomic class of the variant (eg: germline, somatic, and prenatal)                 |
 | DataElementConceptDefFR | Classe génomique du variant (par exemple: constitutionel, somatique et prénatal) |
 
 ## Specifications

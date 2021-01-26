@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                   |
-|:------------------------|:------------------------|
-| ObjectClass             | BiologicalSample        |
-| ObjectProperty          | Nature                  |
-| DataElementConcept      | BiologicalSample_Nature |
-| ObjectPropertyLabelEN   | Nature                  |
+| Attribute               | Value                    |
+|:------------------------|:-------------------------|
+| ObjectClass             | BiologicalSample         |
+| ObjectProperty          | Nature                   |
+| DataElementConcept      | BiologicalSample_Nature  |
+| ObjectPropertyLabelEN   | Nature                   |
 | ObjectPropertyLabelFR   | Nature de l'échantillon |
-| DataElementConceptDefEN | Nature of the sample    |
+| DataElementConceptDefEN | Nature of the sample     |
 | DataElementConceptDefFR | Nature de l'échantillon |
 
 ## Specifications

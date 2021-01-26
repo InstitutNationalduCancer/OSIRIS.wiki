@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Alteration Type                                                   |
 | ObjectPropertyLabelFR   | Alteration Type                                                   |
 | DataElementConceptDefEN | General type of the detected genetic alteration (high level type) |
-| DataElementConceptDefFR | Type général de l'altération génétique (type de haut niveau)      |
+| DataElementConceptDefFR | Type général de l'altération génétique (type de haut niveau) |
 
 ## Specifications
 

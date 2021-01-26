@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Segment Intensity                |
 | ObjectPropertyLabelFR   | Segment Intensity                |
 | DataElementConceptDefEN | Intensity of the measured signal |
-| DataElementConceptDefFR | Intensité du signal mesuré       |
+| DataElementConceptDefFR | Intensité du signal mesuré     |
 
 ## Specifications
 

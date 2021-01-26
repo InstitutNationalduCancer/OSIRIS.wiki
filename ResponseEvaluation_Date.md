@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                            |
-|:------------------------|:-------------------------------------------------|
-| ObjectClass             | ResponseEvaluation                               |
-| ObjectProperty          | Date                                             |
-| DataElementConcept      | ResponseEvaluation_Date                          |
-| ObjectPropertyLabelEN   | Date                                             |
+| Attribute               | Value                                              |
+|:------------------------|:---------------------------------------------------|
+| ObjectClass             | ResponseEvaluation                                 |
+| ObjectProperty          | Date                                               |
+| DataElementConcept      | ResponseEvaluation_Date                            |
+| ObjectPropertyLabelEN   | Date                                               |
 | ObjectPropertyLabelFR   | Date de l'évaluation de la réponse               |
-| DataElementConceptDefEN | Date of assessment of treatment response         |
+| DataElementConceptDefEN | Date of assessment of treatment response           |
 | DataElementConceptDefFR | Date de l'évaluation de la réponse au traitement |
 
 ## Specifications

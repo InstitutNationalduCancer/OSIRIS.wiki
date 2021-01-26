@@ -27,12 +27,12 @@
 
 ## ConceptualDomain
 
-| ValueMeaning   | LabelValueMeaning                   |
-|:---------------|:------------------------------------|
-| OSIRIS:C60-1   | Room temperature                    |
+| ValueMeaning   | LabelValueMeaning                     |
+|:---------------|:--------------------------------------|
+| OSIRIS:C60-1   | Room temperature                      |
 | OSIRIS:C60-2   | Between 2 °C and 10 °C              |
 | OSIRIS:C60-3   | Between -18 °C and -35 °C           |
 | OSIRIS:C60-4   | Between -60 °C and -85 °C           |
 | OSIRIS:C60-5   | Liquid nitrogen, -150 °C to -196 °C |
-| OSIRIS:C60-6   | Other                               |
-| UMLS:C0439673  | Unknown                             |
+| OSIRIS:C60-6   | Other                                 |
+| UMLS:C0439673  | Unknown                               |

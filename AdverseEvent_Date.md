@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                         |
-|:------------------------|:----------------------------------------------|
-| ObjectClass             | AdverseEvent                                  |
-| ObjectProperty          | Date                                          |
-| DataElementConcept      | AdverseEvent_Date                             |
-| ObjectPropertyLabelEN   | Date                                          |
+| Attribute               | Value                                            |
+|:------------------------|:-------------------------------------------------|
+| ObjectClass             | AdverseEvent                                     |
+| ObjectProperty          | Date                                             |
+| DataElementConcept      | AdverseEvent_Date                                |
+| ObjectPropertyLabelEN   | Date                                             |
 | ObjectPropertyLabelFR   | Date de l'événement indésirable               |
-| DataElementConceptDefEN | Date of the diagnosis of the adverse event    |
+| DataElementConceptDefEN | Date of the diagnosis of the adverse event       |
 | DataElementConceptDefFR | Date du diagnostic de l'événement indésirable |
 
 ## Specifications

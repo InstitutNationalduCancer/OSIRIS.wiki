@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Pathogenicity                                                                                    |
 | ObjectPropertyLabelFR   | Pathogenicity                                                                                    |
 | DataElementConceptDefEN | Conclusion of the biologist on the pathogenicity of the variant before the Molecular Tumor Board |
-| DataElementConceptDefFR | Conclusion du biologiste sur la pathogénicité du variant avant la rcpm                           |
+| DataElementConceptDefFR | Conclusion du biologiste sur la pathogénicité du variant avant la rcpm                         |
 
 ## Specifications
 

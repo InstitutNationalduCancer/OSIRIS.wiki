@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                                    |
-|:------------------------|:-------------------------------------------------------------------------|
-| ObjectClass             | OmicAnalysis                                                             |
-| ObjectProperty          | AlgorithmicPloidy                                                        |
-| DataElementConcept      | OmicAnalysis_AlgorithmicPloidy                                           |
-| ObjectPropertyLabelEN   | Algorithmic Ploidy                                                       |
-| ObjectPropertyLabelFR   | Algorithmic Ploidy                                                       |
-| DataElementConceptDefEN | Calculated number of sets of chromosomes in a cell of the sample         |
+| Attribute               | Value                                                                      |
+|:------------------------|:---------------------------------------------------------------------------|
+| ObjectClass             | OmicAnalysis                                                               |
+| ObjectProperty          | AlgorithmicPloidy                                                          |
+| DataElementConcept      | OmicAnalysis_AlgorithmicPloidy                                             |
+| ObjectPropertyLabelEN   | Algorithmic Ploidy                                                         |
+| ObjectPropertyLabelFR   | Algorithmic Ploidy                                                         |
+| DataElementConceptDefEN | Calculated number of sets of chromosomes in a cell of the sample           |
 | DataElementConceptDefFR | Nombre de sets de chromosomes calculé pour une cellules de l'échantillon |
 
 ## Specifications

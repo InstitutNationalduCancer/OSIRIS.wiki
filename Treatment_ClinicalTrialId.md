@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Clinical Trial Id                    |
 | ObjectPropertyLabelFR   | Identifiant de l'essai clinique      |
 | DataElementConceptDefEN | NCT identifier of the clinical study |
-| DataElementConceptDefFR | Identifiant NCT de l'étude clinique  |
+| DataElementConceptDefFR | Identifiant NCT de l'étude clinique |
 
 ## Specifications
 

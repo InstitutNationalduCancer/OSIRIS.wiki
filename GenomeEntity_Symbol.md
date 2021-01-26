@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                |
-|:------------------------|:---------------------|
-| ObjectClass             | GenomeEntity         |
-| ObjectProperty          | Symbol               |
-| DataElementConcept      | GenomeEntity_Symbol  |
-| ObjectPropertyLabelEN   | Symbol               |
-| ObjectPropertyLabelFR   | Symbol               |
-| DataElementConceptDefEN | Hugo gene symbol     |
+| Attribute               | Value                 |
+|:------------------------|:----------------------|
+| ObjectClass             | GenomeEntity          |
+| ObjectProperty          | Symbol                |
+| DataElementConcept      | GenomeEntity_Symbol   |
+| ObjectPropertyLabelEN   | Symbol                |
+| ObjectPropertyLabelFR   | Symbol                |
+| DataElementConceptDefEN | Hugo gene symbol      |
 | DataElementConceptDefFR | Symbole Hugo du gène |
 
 ## Specifications

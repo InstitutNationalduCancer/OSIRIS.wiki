@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                         |
-|:------------------------|:--------------------------------------------------------------|
-| ObjectClass             | GenomeEntity                                                  |
-| ObjectProperty          | Type                                                          |
-| DataElementConcept      | GenomeEntity_Type                                             |
-| ObjectPropertyLabelEN   | Type                                                          |
-| ObjectPropertyLabelFR   | Type                                                          |
-| DataElementConceptDefEN | Type of the genome entity. For eg: gene, mRNA, ncRNA...       |
+| Attribute               | Value                                                            |
+|:------------------------|:-----------------------------------------------------------------|
+| ObjectClass             | GenomeEntity                                                     |
+| ObjectProperty          | Type                                                             |
+| DataElementConcept      | GenomeEntity_Type                                                |
+| ObjectPropertyLabelEN   | Type                                                             |
+| ObjectPropertyLabelFR   | Type                                                             |
+| DataElementConceptDefEN | Type of the genome entity. For eg: gene, mRNA, ncRNA...          |
 | DataElementConceptDefFR | Type de l'entité du génome. Par exemple: gène, ARNm, ARNnc .. |
 
 ## Specifications

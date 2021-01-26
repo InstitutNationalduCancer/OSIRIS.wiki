@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                           |
-|:------------------------|:----------------------------------------------------------------|
-| ObjectClass             | VariantInSample                                                 |
-| ObjectProperty          | AllelicState                                                    |
-| DataElementConcept      | VariantInSample_AllelicState                                    |
-| ObjectPropertyLabelEN   | Allelic State                                                   |
-| ObjectPropertyLabelFR   | Allelic State                                                   |
-| DataElementConceptDefEN | Level of allelic occurrence of a DNA Sequence Variation         |
+| Attribute               | Value                                                             |
+|:------------------------|:------------------------------------------------------------------|
+| ObjectClass             | VariantInSample                                                   |
+| ObjectProperty          | AllelicState                                                      |
+| DataElementConcept      | VariantInSample_AllelicState                                      |
+| ObjectPropertyLabelEN   | Allelic State                                                     |
+| ObjectPropertyLabelFR   | Allelic State                                                     |
+| DataElementConceptDefEN | Level of allelic occurrence of a DNA Sequence Variation           |
 | DataElementConceptDefFR | Niveau d'occurrence allélique d'une variation de séquence d'ADN |
 
 ## Specifications

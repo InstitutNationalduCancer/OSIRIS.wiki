@@ -8,9 +8,9 @@
 | ObjectProperty          | CollectDate                  |
 | DataElementConcept      | BiologicalSample_CollectDate |
 | ObjectPropertyLabelEN   | Collect Date                 |
-| ObjectPropertyLabelFR   | Date du prélèvement          |
+| ObjectPropertyLabelFR   | Date du prélèvement        |
 | DataElementConceptDefEN | Date of sampling             |
-| DataElementConceptDefFR | Date du prélèvement          |
+| DataElementConceptDefFR | Date du prélèvement        |
 
 ## Specifications
 

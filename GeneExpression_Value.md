@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                            |
-|:------------------------|:---------------------------------|
-| ObjectClass             | GeneExpression                   |
-| ObjectProperty          | Value                            |
-| DataElementConcept      | GeneExpression_Value             |
-| ObjectPropertyLabelEN   | Value                            |
-| ObjectPropertyLabelFR   | Value                            |
-| DataElementConceptDefEN | Numerical value for expression   |
+| Attribute               | Value                             |
+|:------------------------|:----------------------------------|
+| ObjectClass             | GeneExpression                    |
+| ObjectProperty          | Value                             |
+| DataElementConcept      | GeneExpression_Value              |
+| ObjectPropertyLabelEN   | Value                             |
+| ObjectPropertyLabelFR   | Value                             |
+| DataElementConceptDefEN | Numerical value for expression    |
 | DataElementConceptDefFR | Valeur numérique de l'expression |
 
 ## Specifications

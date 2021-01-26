@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                                      |
-|:------------------------|:---------------------------------------------------------------------------|
-| ObjectClass             | Patient                                                                    |
-| ObjectProperty          | LastNewsStatus                                                             |
-| DataElementConcept      | Patient_LastNewsStatus                                                     |
-| ObjectPropertyLabelEN   | Last News Status                                                           |
-| ObjectPropertyLabelFR   | Etat aux dernières nouvelles                                               |
-| DataElementConceptDefEN | Indicator of the patient's last known vital status (alive or deceased)     |
+| Attribute               | Value                                                                           |
+|:------------------------|:--------------------------------------------------------------------------------|
+| ObjectClass             | Patient                                                                         |
+| ObjectProperty          | LastNewsStatus                                                                  |
+| DataElementConcept      | Patient_LastNewsStatus                                                          |
+| ObjectPropertyLabelEN   | Last News Status                                                                |
+| ObjectPropertyLabelFR   | Etat aux dernières nouvelles                                                   |
+| DataElementConceptDefEN | Indicator of the patient's last known vital status (alive or deceased)          |
 | DataElementConceptDefFR | Indicateur de l'état du patient aux dernières nouvelles (Vivant ou décédé) |
 
 ## Specifications

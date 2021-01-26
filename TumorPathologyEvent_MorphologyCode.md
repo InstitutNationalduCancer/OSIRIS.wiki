@@ -2,15 +2,15 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                                                    |
-|:------------------------|:-----------------------------------------------------------------------------------------|
-| ObjectClass             | TumorPathologyEvent                                                                      |
-| ObjectProperty          | MorphologyCode                                                                           |
-| DataElementConcept      | TumorPathologyEvent_MorphologyCode                                                       |
-| ObjectPropertyLabelEN   | Morphology Code                                                                          |
-| ObjectPropertyLabelFR   | Code Morphologie / Lésion                                                                |
-| DataElementConceptDefEN | Code international de la lésion / type histologique / morphologie de l'événement tumoral |
-| DataElementConceptDefFR | International lesion code / Histological type / Tumor morphology                         |
+| Attribute               | Value                                                                                       |
+|:------------------------|:--------------------------------------------------------------------------------------------|
+| ObjectClass             | TumorPathologyEvent                                                                         |
+| ObjectProperty          | MorphologyCode                                                                              |
+| DataElementConcept      | TumorPathologyEvent_MorphologyCode                                                          |
+| ObjectPropertyLabelEN   | Morphology Code                                                                             |
+| ObjectPropertyLabelFR   | Code Morphologie / Lésion                                                                  |
+| DataElementConceptDefEN | International lesion code / Histological type / Tumor morphology                            |
+| DataElementConceptDefFR | Code international de la lésion / type histologique / morphologie de l'événement tumoral |
 
 ## Specifications
 

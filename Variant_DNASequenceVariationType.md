@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                             |
-|:------------------------|:--------------------------------------------------|
-| ObjectClass             | Variant                                           |
-| ObjectProperty          | DNASequenceVariationType                          |
-| DataElementConcept      | Variant_DNASequenceVariationType                  |
-| ObjectPropertyLabelEN   | DNA Sequence Variation Type                       |
-| ObjectPropertyLabelFR   | DNA Sequence Variation Type                       |
-| DataElementConceptDefEN | Codified type of the DNA sequence variation       |
+| Attribute               | Value                                               |
+|:------------------------|:----------------------------------------------------|
+| ObjectClass             | Variant                                             |
+| ObjectProperty          | DNASequenceVariationType                            |
+| DataElementConcept      | Variant_DNASequenceVariationType                    |
+| ObjectPropertyLabelEN   | DNA Sequence Variation Type                         |
+| ObjectPropertyLabelFR   | DNA Sequence Variation Type                         |
+| DataElementConceptDefEN | Codified type of the DNA sequence variation         |
 | DataElementConceptDefFR | Type codifié de la variation de la séquence d'ADN |
 
 ## Specifications

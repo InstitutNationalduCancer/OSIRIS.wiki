@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Date Of Experiment                     |
 | ObjectPropertyLabelFR   | Date Of Experiment                     |
 | DataElementConceptDefEN | Date when the experiment was performed |
-| DataElementConceptDefFR | Date de l'expérience                   |
+| DataElementConceptDefFR | Date de l'expérience                  |
 
 ## Specifications
 

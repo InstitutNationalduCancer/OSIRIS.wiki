@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                      |
-|:------------------------|:-------------------------------------------|
-| ObjectClass             | TumorPathologyEvent                        |
-| ObjectProperty          | HistologicalGradeType                      |
-| DataElementConcept      | TumorPathologyEvent_HistologicalGradeType  |
-| ObjectPropertyLabelEN   | Histological Grade Type                    |
-| ObjectPropertyLabelFR   | HistologicalGradeType                      |
-| DataElementConceptDefEN | List of histological grading scales        |
+| Attribute               | Value                                       |
+|:------------------------|:--------------------------------------------|
+| ObjectClass             | TumorPathologyEvent                         |
+| ObjectProperty          | HistologicalGradeType                       |
+| DataElementConcept      | TumorPathologyEvent_HistologicalGradeType   |
+| ObjectPropertyLabelEN   | Histological Grade Type                     |
+| ObjectPropertyLabelFR   | HistologicalGradeType                       |
+| DataElementConceptDefEN | List of histological grading scales         |
 | DataElementConceptDefFR | Liste des échelles de grading histologique |
 
 ## Specifications

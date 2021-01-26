@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                          |
-|:------------------------|:-----------------------------------------------|
-| ObjectClass             | TumorPathologyEvent                            |
-| ObjectProperty          | Laterality                                     |
-| DataElementConcept      | TumorPathologyEvent_Laterality                 |
-| ObjectPropertyLabelEN   | Laterality                                     |
+| Attribute               | Value                                            |
+|:------------------------|:-------------------------------------------------|
+| ObjectClass             | TumorPathologyEvent                              |
+| ObjectProperty          | Laterality                                       |
+| DataElementConcept      | TumorPathologyEvent_Laterality                   |
+| ObjectPropertyLabelEN   | Laterality                                       |
 | ObjectPropertyLabelFR   | Latéralité                                     |
-| DataElementConceptDefEN | Laterality of location (if it exists)          |
+| DataElementConceptDefEN | Laterality of location (if it exists)            |
 | DataElementConceptDefFR | Latéralité de la localisation (si elle existe) |
 
 ## Specifications

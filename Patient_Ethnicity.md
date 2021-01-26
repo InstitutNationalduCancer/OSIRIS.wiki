@@ -8,7 +8,7 @@
 | ObjectProperty          | Ethnicity                   |
 | DataElementConcept      | Patient_Ethnicity           |
 | ObjectPropertyLabelEN   | Ethnicity                   |
-| ObjectPropertyLabelFR   | Ethnicité                   |
+| ObjectPropertyLabelFR   | Ethnicité                  |
 | DataElementConceptDefEN | Ethnicity of the patient    |
 | DataElementConceptDefFR | Origine ethnique du patient |
 

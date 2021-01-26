@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                      |
-|:------------------------|:-------------------------------------------|
-| ObjectClass             | Alteration                                 |
-| ObjectProperty          | GenomeBuild                                |
-| DataElementConcept      | Alteration_GenomeBuild                     |
-| ObjectPropertyLabelEN   | Genome Build                               |
-| ObjectPropertyLabelFR   | Genome Build                               |
-| DataElementConceptDefEN | Genome Build used for reference            |
+| Attribute               | Value                                          |
+|:------------------------|:-----------------------------------------------|
+| ObjectClass             | Alteration                                     |
+| ObjectProperty          | GenomeBuild                                    |
+| DataElementConcept      | Alteration_GenomeBuild                         |
+| ObjectPropertyLabelEN   | Genome Build                                   |
+| ObjectPropertyLabelFR   | Genome Build                                   |
+| DataElementConceptDefEN | Genome Build used for reference                |
 | DataElementConceptDefFR | Version du génome utilisée comme référence |
 
 ## Specifications

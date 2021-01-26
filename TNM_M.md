@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                          |
-|:------------------------|:-----------------------------------------------|
-| ObjectClass             | TNM                                            |
-| ObjectProperty          | M                                              |
-| DataElementConcept      | TNM_M                                          |
-| ObjectPropertyLabelEN   | M                                              |
-| ObjectPropertyLabelFR   | M                                              |
-| DataElementConceptDefEN | Remote propagation, presence of metastases     |
+| Attribute               | Value                                             |
+|:------------------------|:--------------------------------------------------|
+| ObjectClass             | TNM                                               |
+| ObjectProperty          | M                                                 |
+| DataElementConcept      | TNM_M                                             |
+| ObjectPropertyLabelEN   | M                                                 |
+| ObjectPropertyLabelFR   | M                                                 |
+| DataElementConceptDefEN | Remote propagation, presence of metastases        |
 | DataElementConceptDefFR | Propagation à distance, présence de métastases |
 
 ## Specifications

@@ -8,7 +8,7 @@
 | ObjectProperty          | LineNumber           |
 | DataElementConcept      | Treatment_LineNumber |
 | ObjectPropertyLabelEN   | Line Number          |
-| ObjectPropertyLabelFR   | Numéro de ligne      |
+| ObjectPropertyLabelFR   | Numéro de ligne     |
 | DataElementConceptDefEN | Line of treatment    |
 | DataElementConceptDefFR | Ligne de traitement  |
 

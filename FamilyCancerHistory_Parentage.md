@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Parentage                     |
 | ObjectPropertyLabelFR   | Parentage                     |
 | DataElementConceptDefEN | Family relationship           |
-| DataElementConceptDefFR | Lien de parenté               |
+| DataElementConceptDefFR | Lien de parenté              |
 
 ## Specifications
 

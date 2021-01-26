@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                               |
-|:------------------------|:------------------------------------|
-| ObjectClass             | BiologicalSample                    |
-| ObjectProperty          | ExternalAccession                   |
-| DataElementConcept      | BiologicalSample_ExternalAccession  |
-| ObjectPropertyLabelEN   | Sample External Accession           |
+| Attribute               | Value                                |
+|:------------------------|:-------------------------------------|
+| ObjectClass             | BiologicalSample                     |
+| ObjectProperty          | ExternalAccession                    |
+| DataElementConcept      | BiologicalSample_ExternalAccession   |
+| ObjectPropertyLabelEN   | Sample External Accession            |
 | ObjectPropertyLabelFR   | Id unique de l'échantillon          |
-| DataElementConceptDefEN | Unique identifier of the sample     |
+| DataElementConceptDefEN | Unique identifier of the sample      |
 | DataElementConceptDefFR | Identifiant unique de l'échantillon |
 
 ## Specifications

@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                         |
-|:------------------------|:----------------------------------------------|
-| ObjectClass             | Validation                                    |
-| ObjectProperty          | Status                                        |
-| DataElementConcept      | Validation_Status                             |
-| ObjectPropertyLabelEN   | Status                                        |
-| ObjectPropertyLabelFR   | Status                                        |
-| DataElementConceptDefEN | Validation status of the detected alteration  |
+| Attribute               | Value                                            |
+|:------------------------|:-------------------------------------------------|
+| ObjectClass             | Validation                                       |
+| ObjectProperty          | Status                                           |
+| DataElementConcept      | Validation_Status                                |
+| ObjectPropertyLabelEN   | Status                                           |
+| ObjectPropertyLabelFR   | Status                                           |
+| DataElementConceptDefEN | Validation status of the detected alteration     |
 | DataElementConceptDefFR | Status de validation de l'altération détectée |
 
 ## Specifications

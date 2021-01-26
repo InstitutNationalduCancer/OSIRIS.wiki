@@ -27,10 +27,10 @@
 
 ## ConceptualDomain
 
-| ValueMeaning   | LabelValueMeaning            |
-|:---------------|:-----------------------------|
-| c              | Clinique                     |
-| p              | Pathologique                 |
+| ValueMeaning   | LabelValueMeaning             |
+|:---------------|:------------------------------|
+| c              | Clinique                      |
+| p              | Pathologique                  |
 | y              | Après traitement neoadjuvant |
-| u              | Radiologique                 |
-| UMLS:C0439673  | Unknown                      |
+| u              | Radiologique                  |
+| UMLS:C0439673  | Unknown                       |

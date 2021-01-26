@@ -10,7 +10,7 @@
 | ObjectPropertyLabelEN   | Genomic Start                                                                                 |
 | ObjectPropertyLabelFR   | Genomic Start                                                                                 |
 | DataElementConceptDefEN | Nucleotide location for start of genomic finding on the positive (+) genomics strand, 1-based |
-| DataElementConceptDefFR | Localisation du nucléotide de début de l'altération détectée                                  |
+| DataElementConceptDefFR | Localisation du nucléotide de début de l'altération détectée                             |
 
 ## Specifications
 

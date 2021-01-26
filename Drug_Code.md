@@ -2,14 +2,14 @@
 
 ## Data Element Concept
 
-| Attribute               | Value                                                             |
-|:------------------------|:------------------------------------------------------------------|
-| ObjectClass             | Drug                                                              |
-| ObjectProperty          | Code                                                              |
-| DataElementConcept      | Drug_Code                                                         |
-| ObjectPropertyLabelEN   | Code                                                              |
-| ObjectPropertyLabelFR   | Code molécule                                                     |
-| DataElementConceptDefEN | Therapeutic classification code (5th level if possible)           |
+| Attribute               | Value                                                               |
+|:------------------------|:--------------------------------------------------------------------|
+| ObjectClass             | Drug                                                                |
+| ObjectProperty          | Code                                                                |
+| DataElementConcept      | Drug_Code                                                           |
+| ObjectPropertyLabelEN   | Code                                                                |
+| ObjectPropertyLabelFR   | Code molécule                                                      |
+| DataElementConceptDefEN | Therapeutic classification code (5th level if possible)             |
 | DataElementConceptDefFR | Code de la classification thérapeutique (5ème niveau si possible) |
 
 ## Specifications
