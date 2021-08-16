@@ -4,7 +4,16 @@ If you are interested in the OSIRIS data framework and you want to contribute an
 
 2. Have a look to the [OSIRIS physical model schema](https://github.com/siric-osiris/OSIRIS/blob/master/documentation/MPD_OSIRIS_model_v1.1.05.png) and check if the concept (or an attribute of a concept) you want to add doesn't already exist. If not, you can start suggesting OSIRIS model extensions!
 
-
-3. Edit **the Data Element Concept** file (data/DataElementConcept.tsv)
-  * __ObjectClass__
-  *
+3. Edit **the Data Element Concept** file (data/DataElementConcept.tsv), add/update any information : 
+  * _ObjectClass_ : the name of the concept to add/update
+  * _ObjectProperty_ : the name of a property/attribute to add/update
+  * _DataElementConcept_ : the Data Element Concept key which MUST be the concatenation of the _ObjectClass_ value and the _ObjectProperty_ value separated by an underscore ("_")
+  * _ObjectPropertyLabelEN_
+  * _ObjectPropertyLabelFR_
+  * _ConceptualDomain_
+  * _FormatConceptualDomain_
+  * _Required_
+  * _DataElementConceptDefFR_
+  * _DataElementConceptDefEN_
+  * _IdDataElementConcept_
+  * _Examples_
