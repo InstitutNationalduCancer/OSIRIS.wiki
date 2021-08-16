@@ -6,4 +6,5 @@ If you are interested in the OSIRIS data framework and you want to contribute an
 
 
 3. Edit **the Data Element Concept** file (data/DataElementConcept.tsv)
-  * lkjljl
+  * __ObjectClass__
+  *
