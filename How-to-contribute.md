@@ -17,3 +17,7 @@ If you are interested in the OSIRIS data framework and you want to contribute an
   * _DataElementConceptDefEN_ : the english description of the Data Element Concept
   * _IdDataElementConcept_ : if you're adding a new Data Element Concept, please add **NEW** in this field, otherwise leave it as it is.
   * _Examples_ : please, give some examples of possible values for the property
+
+If the concepts or the properties that you are adding require the use of value sets, you have to complete the **ConceptualDomain** file and add the corresponding value sets. We *DON'T RECOMMEND TO UPDATE THE EXISTING VALUE SETS* but you can suggest any modifications by declaring Github issues.
+
+4. Edit **the Conceptuall Domain** file (data/ConceptualDomain.tsv), add any information :
