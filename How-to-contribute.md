@@ -29,7 +29,16 @@ If the concepts or the properties that you are adding require the use of value s
   * _FormatConceptualDomain_ : the general format of the values (String, Integer, Float, etc.)
   * _ConceptualDomain_ : the name of the value set. The name of the value set MUST be the same at the one used in the field _ConceptualDomain_ in the **Data Element Concept** file.
 
-Last step, for data integration purpose, we have defined specific flat files (called "pivot" files). There is one file by existing concept (Patient, TumorPathologyEvent, BiologicalSample, etc.). Each file is named using the following naming system *OSIRIS_pivot_&lt;ObjectClass&gt;.csv*
+For data integration purpose, we have defined specific flat files (called "pivot" files). There is one file by existing concept (Patient, TumorPathologyEvent, BiologicalSample, etc.). Each file is named using the following naming system *OSIRIS_pivot_&lt;ObjectClass&gt;.csv*
 
 5. If you want to update existing pivot files, edit the corresponding file and add or update fields.
 6. If you want to create a new pivot file for adding a new concept, add another pivot file in the [pivot/ directory](https://github.com/siric-osiris/OSIRIS/tree/master/pivot) of your local repository. Please comply with the naming system described above.
+
+Last steps, you are almost done...
+
+7. Commit and push your modifications on your Github fork
+8. If you want to contribute and make your updates available in the official OSIRIS release, please make a Github pull request.
+
+The OSIRIS group will assess your request, check its relevance and control if there is no conflict with the current OSIRIS model. If your request is granted, your contribution will be added to the official OSIRIS model and the OSIRIS physical model will be updated by the OSIRIS group.
+
+For any question or support, please contact us at contact@siric-osiris.fr
