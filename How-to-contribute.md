@@ -29,4 +29,4 @@ If the concepts or the properties that you are adding require the use of value s
   * _FormatConceptualDomain_ : the general format of the values (String, Integer, Float, etc.)
   * _ConceptualDomain_ : the name of the value set. The name of the value set MUST be the same at the one used in the field _ConceptualDomain_ in the **Data Element Concept** file.
 
-Last step, for data integration purpose, we have defined specific flat files (called "pivot" files). There is one file by existing concept (Patient, TumorPathologyEvent, BiologicalSample, etc.). Each file is named using the following naming system _OSIRIS_pivot_<ObjectClass>.csv_
+Last step, for data integration purpose, we have defined specific flat files (called "pivot" files). There is one file by existing concept (Patient, TumorPathologyEvent, BiologicalSample, etc.). Each file is named using the following naming system *OSIRIS_pivot_<ObjectClass>.csv*
