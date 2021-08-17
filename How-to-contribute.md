@@ -32,4 +32,4 @@ If the concepts or the properties that you are adding require the use of value s
 Last step, for data integration purpose, we have defined specific flat files (called "pivot" files). There is one file by existing concept (Patient, TumorPathologyEvent, BiologicalSample, etc.). Each file is named using the following naming system *OSIRIS_pivot_&lt;ObjectClass&gt;.csv*
 
 5. If you want to update existing pivot files, edit the corresponding file and add or update fields.
-6. If you want to create a new pivot file for adding a new concept, add another pivot file in the [pivot/ directory](https://github.com/siric-osiris/OSIRIS/tree/master/pivot) of your local repository.
+6. If you want to create a new pivot file for adding a new concept, add another pivot file in the [pivot/ directory](https://github.com/siric-osiris/OSIRIS/tree/master/pivot) of your local repository. Please comply with the naming system described above.
