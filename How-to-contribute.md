@@ -8,8 +8,8 @@ If you are interested in the OSIRIS data framework and you want to contribute an
   * _ObjectClass_ : the name of the concept to add/update
   * _ObjectProperty_ : the name of a property/attribute to add/update
   * _DataElementConcept_ : the Data Element Concept key which MUST be the concatenation of the _ObjectClass_ value and the _ObjectProperty_ value separated by an underscore ("_")
-  * _ObjectPropertyLabelEN_
-  * _ObjectPropertyLabelFR_
+  * _ObjectPropertyLabelEN_ : the english label of the property
+  * _ObjectPropertyLabelFR_ :
   * _ConceptualDomain_
   * _FormatConceptualDomain_
   * _Required_
