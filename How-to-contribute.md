@@ -10,7 +10,7 @@ If you are interested in the OSIRIS data framework and you want to contribute an
   * _DataElementConcept_ : the Data Element Concept key which MUST be the concatenation of the _ObjectClass_ value and the _ObjectProperty_ value separated by an underscore ("_")
   * _ObjectPropertyLabelEN_ : the english label of the property
   * _ObjectPropertyLabelFR_ : the french label of the property
-  * _ConceptualDomain_ : if your property is using a value set, please indicate here the name of the value set. The name of the value set MUST be the same at the one used in the field _ConceptualDomain_ in the **Conceptual Domain** file.
+  * _ConceptualDomain_ : if your property is using a value set, please indicate here the name of the value set. The name of the value set MUST be the same as the one used in the field _ConceptualDomain_ in the **Conceptual Domain** file.
   * _FormatConceptualDomain_ : the format of  the property value (String, Integer, Float, Date)
   * _Required_ : indicate if the property is _optional_ or _mandatory_ (if the property is mandatory with conditions, please detail the rule)
   * _DataElementConceptDefFR_ : the french description of the Data Element Concept
